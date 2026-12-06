@@ -1,0 +1,4499 @@
+entity_label,entity_norm,contexts
+LOC,Llano,38
+LOC,México,25
+LOC,Belén,20
+LOC,Merced,13
+LOC,acá,12
+LOC,Candelaria Reinosa,11
+LOC,Macondo,11
+LOC,Betania,10
+LOC,Jerusalén,10
+LOC,Norte,10
+LOC,Abancay,9
+LOC,Cardos,9
+LOC,Concepción,9
+LOC,Matiana,9
+LOC,Casa Grande,8
+LOC,Daba,8
+LOC,Ixtepec,8
+LOC,Palemón,8
+LOC,Tehuantepec,8
+LOC,méiz,8
+LOC,Allá,7
+LOC,Dolores,7
+LOC,Providencia,7
+LOC,Belleza,6
+LOC,Labastida,6
+LOC,Océano,6
+LOC,Sur,6
+LOC,Tatacuatzín,6
+LOC,Tembladero,6
+LOC,Tocayo,6
+LOC,Torres de San Miguel,6
+LOC,chipichipi,6
+LOC,Calle Ancha,5
+LOC,Candelaria,5
+LOC,Clamores,5
+LOC,Florentina,5
+LOC,Francia,5
+LOC,Galilea,5
+LOC,Guadalajara,5
+LOC,Huánuco,5
+LOC,Media Luna,5
+LOC,Oaxaca,5
+LOC,Pachachaca,5
+LOC,Roma,5
+LOC,Sonora,5
+LOC,lago bello,5
+LOC,Aguascalientes,4
+LOC,Andalucía,4
+LOC,Arriba,4
+LOC,Baracoa,4
+LOC,Bósforo,4
+LOC,Castilla,4
+LOC,Chaco,4
+LOC,Chamula,4
+LOC,Chiapas,4
+LOC,Chihuahua,4
+LOC,Ciudad Real,4
+LOC,Coatzacoalcos,4
+LOC,Comitán,4
+LOC,Conejos,4
+LOC,Cuba,4
+LOC,Cuchilla Redonda,4
+LOC,Cuzco,4
+LOC,Egeo,4
+LOC,Euryanthe,4
+LOC,Extremadura,4
+LOC,Fíjese,4
+LOC,Gibraltar,4
+LOC,Gobierno,4
+LOC,Haití,4
+LOC,Jamaica,4
+LOC,La Cerro,4
+LOC,Lorenzo,4
+LOC,Mañana Chonita,4
+LOC,Mediterráneo,4
+LOC,Paso de la Malinche,4
+LOC,Poniente,4
+LOC,Puebla,4
+LOC,Rancas,4
+LOC,Santa Cruz de las Cruces,4
+LOC,Sapukai,4
+LOC,Sentado,4
+LOC,Sierra Madre Oriental,4
+LOC,Siracusa,4
+LOC,Tamiahua,4
+LOC,Tapona,4
+LOC,Túnez,4
+LOC,Veracruz,4
+LOC,Zacatecas,4
+LOC,enjuiciarás,4
+LOC,la india,4
+LOC,las Antillas,4
+LOC,veracruzana,4
+LOC,Abajo,3
+LOC,Acapulco,3
+LOC,Bajío,3
+LOC,Barranca,3
+LOC,Bililo,3
+LOC,Boquerón,3
+LOC,Bruselas,3
+LOC,Calvillo,3
+LOC,Canán,3
+LOC,Cerro de Pasco,3
+LOC,Chonita,3
+LOC,Cocuya,3
+LOC,Colegio,3
+LOC,Comala,3
+LOC,Corrí,3
+LOC,Costa Dulce,3
+LOC,Cuilán,3
+LOC,Fundaba,3
+LOC,Jalpa,3
+LOC,Juchipila,3
+LOC,Les,3
+LOC,Mira,3
+LOC,Mirando,3
+LOC,Montenegro,3
+LOC,Oriental,3
+LOC,Oía,3
+LOC,Palancares,3
+LOC,Pizarro,3
+LOC,Platicaban,3
+LOC,Salina Cruz,3
+LOC,San Francisco,3
+LOC,San Miguel,3
+LOC,Takurú-Pukú,3
+LOC,Tampico,3
+LOC,Uoronzuelo,3
+LOC,Virginia,3
+LOC,chilaquil,3
+LOC,chile verde,3
+LOC,derredor de ti,3
+LOC,el Santísimo,3
+LOC,islas de la aurora,3
+LOC,lontananza,3
+LOC,los Estados Unidos,3
+LOC,refilón,3
+LOC,reventazón,3
+LOC,Abigeo,2
+LOC,Aduana,2
+LOC,Afuera,2
+LOC,Amagaba,2
+LOC,América,2
+LOC,Anden,2
+LOC,Apango,2
+LOC,Apurímac,2
+LOC,Arrejuntá,2
+LOC,Barro,2
+LOC,Bárbaras,2
+LOC,Cabildo,2
+LOC,Calvario,2
+LOC,Caminábamos,2
+LOC,Cananea,2
+LOC,Capital,2
+LOC,Cerca,2
+LOC,Cerro Korá,2
+LOC,Cerro de Pasco Corporation,2
+LOC,Colonia,2
+LOC,Coludo,2
+LOC,Contemplarás,2
+LOC,Cruz,2
+LOC,Cuestarse,2
+LOC,Cumbre de María Tecún,2
+LOC,Córdoba,2
+LOC,Damasco,2
+LOC,Dicen,2
+LOC,Eh,2
+LOC,El Lazareto,2
+LOC,El Paqui,2
+LOC,El País,2
+LOC,El Primo,2
+LOC,El Tabor,2
+LOC,El Tambor,2
+LOC,Espeso,2
+LOC,Estado,2
+LOC,Estévez,2
+LOC,Europa,2
+LOC,Gendarmería Montada,2
+LOC,Getsemaní una Cruz,2
+LOC,Guadalupe,2
+LOC,Guairá,2
+LOC,Guayquiraró,2
+LOC,Hermosura,2
+LOC,Ilóm,2
+LOC,Imperio,2
+LOC,Inca,2
+LOC,Iría,2
+LOC,Itapé,2
+LOC,Jardín,2
+LOC,La Borrada,2
+LOC,La Canana,2
+LOC,La Gallinera,2
+LOC,La Lucía,2
+LOC,La Tarabilla,2
+LOC,La luna,2
+LOC,Las Nazarenas del Convento de Las Nazarenas,2
+LOC,Lima,2
+LOC,Llegue,2
+LOC,Lobos,2
+LOC,Los Nazarios,2
+LOC,Ludivinia,2
+LOC,Majomut,2
+LOC,Manadas,2
+LOC,Marfa,2
+LOC,Markask’a,2
+LOC,María Tecún,2
+LOC,Michoacán,2
+LOC,Mocoretá,2
+LOC,Moncada,2
+LOC,Musús,2
+LOC,Nazaret,2
+LOC,Nunca,2
+LOC,Oeste,2
+LOC,Pacífico,2
+LOC,Panadero,2
+LOC,Papantla,2
+LOC,Paraguarí,2
+LOC,Paraná,2
+LOC,París,2
+LOC,Piojosa Grande,2
+LOC,Poblados,2
+LOC,Progreso,2
+LOC,Ríos,2
+LOC,San Juan,2
+LOC,San Luis Potosí,2
+LOC,Santa Bárbara,2
+LOC,Santa Madre Iglesia. Dios,2
+LOC,Santo Domingo,2
+LOC,Seguía,2
+LOC,Sicambro,2
+LOC,Sierra,2
+LOC,Sierra Madre,2
+LOC,Siete Casas,2
+LOC,Sinaloa,2
+LOC,Sistema de Riego,2
+LOC,Sopla,2
+LOC,Sulpicia,2
+LOC,Tabor,2
+LOC,Tecolote,2
+LOC,Tecún,2
+LOC,Teocaltiche,2
+LOC,Teotihuacán,2
+LOC,Terrenos,2
+LOC,Tlacochaguaya,2
+LOC,Tlaxcala,2
+LOC,Tonantzintla,2
+LOC,Trujillo,2
+LOC,Trujillos,2
+LOC,Tula,2
+LOC,Tuxtla,2
+LOC,Uxmal,2
+LOC,Valentín,2
+LOC,Viejo,2
+LOC,Virgen del Cepo,2
+LOC,Vomitó,2
+LOC,Yen,2
+LOC,ablandara,2
+LOC,agusanara,2
+LOC,amarillar,2
+LOC,carretela.,2
+LOC,charal,2
+LOC,chile,2
+LOC,damasco,2
+LOC,el Uruguay,2
+LOC,guaimipiré,2
+LOC,güirí güirí güirá,2
+LOC,india,2
+LOC,mar. Allá,2
+LOC,mar…,2
+LOC,olerías,2
+LOC,olerías de Costa Dulce,2
+LOC,reloj de la Doña,2
+LOC,tezontle,2
+LOC,tinajón,2
+LOC,Ángeles,2
+LOC,Ñengas,2
+LOC,Abalanzarse,1
+LOC,Abolió,1
+LOC,Abominación de Belén,1
+LOC,Agios,1
+LOC,Aguardaban,1
+LOC,Alabama,1
+LOC,Alaska,1
+LOC,Alcira,1
+LOC,Alegres,1
+LOC,Aleppo,1
+LOC,Amaranta,1
+LOC,Ambo,1
+LOC,Amozoc,1
+LOC,América Central,1
+LOC,Andahuaylas,1
+LOC,Anduvimos,1
+LOC,Anochece,1
+LOC,Ansias,1
+LOC,Anta,1
+LOC,Apeadero de Rancas,1
+LOC,Apisoné,1
+LOC,Apresurábanse,1
+LOC,Arabia,1
+LOC,Ardillas,1
+LOC,Arena México,1
+LOC,Arquidiócesis,1
+LOC,Arrullado,1
+LOC,Artemio,1
+LOC,Ascalón,1
+LOC,Asoma,1
+LOC,Asunción,1
+LOC,Atravesó,1
+LOC,Audiencia de Tarma,1
+LOC,Avivaba,1
+LOC,Ayuntamiento,1
+LOC,BREVE,1
+LOC,Babel,1
+LOC,Baboso,1
+LOC,Baja,1
+LOC,Bajaban,1
+LOC,Bajaría,1
+LOC,Barcelona,1
+LOC,Barranca Honda,1
+LOC,Barrios,1
+LOC,Bato,1
+LOC,Bengala,1
+LOC,Betulia,1
+LOC,Bobosidad,1
+LOC,Bonita luna! Luna,1
+LOC,Bordeando,1
+LOC,Bras,1
+LOC,Brotaba,1
+LOC,Buenavista,1
+LOC,Buenos Aires,1
+LOC,CAMIONCITO,1
+LOC,Cabeza de Agua,1
+LOC,Cabracán,1
+LOC,Cafarnaum,1
+LOC,Cafepampa,1
+LOC,Cajamarca,1
+LOC,Calmo,1
+LOC,Calzada de los Misterios,1
+LOC,Camposanto,1
+LOC,Canana,1
+LOC,Cansados,1
+LOC,Caribe,1
+LOC,Casa de Ejercicios,1
+LOC,Casa de los Trujillos,1
+LOC,Casa del Corredor,1
+LOC,Casi,1
+LOC,Castillo del Puerto,1
+LOC,Caven,1
+LOC,Cerca de Villa de Pasco,1
+LOC,Cerro,1
+LOC,Chacrapapal,1
+LOC,Chama,1
+LOC,Chaparro,1
+LOC,Charlaba,1
+LOC,Chicos,1
+LOC,Chilpancingo de Bravo,1
+LOC,China,1
+LOC,Chingado,1
+LOC,Chonita… Preparábanse,1
+LOC,Chorreó,1
+LOC,Chuto,1
+LOC,Ciegos,1
+LOC,Ciudad Real? ¿Eran,1
+LOC,Ciudad de México,1
+LOC,Cocula,1
+LOC,Cohibida,1
+LOC,Collao,1
+LOC,Colombina,1
+LOC,Comandancia,1
+LOC,Comandancia Militar,1
+LOC,Comerciantes,1
+LOC,Comprará,1
+LOC,Condebamba,1
+LOC,Constantinopla,1
+LOC,Contemplaban,1
+LOC,Contla,1
+LOC,Coracora,1
+LOC,Cornejo,1
+LOC,Corral de los Tránsitos,1
+LOC,Corrales,1
+LOC,Corrían,1
+LOC,Cristóbal,1
+LOC,Cruce de la Providencia,1
+LOC,Cuanto,1
+LOC,Cuartel General,1
+LOC,Cuchuí,1
+LOC,Cuernavaca,1
+LOC,Cueva de mecos,1
+LOC,Culebro,1
+LOC,Culoeléctrico,1
+LOC,Cumbre de María,1
+LOC,Cuquío,1
+LOC,Cura,1
+LOC,Curandero,1
+LOC,Cálmese,1
+LOC,Cárcel,1
+LOC,DESPUÉS DE LA,1
+LOC,Damas del Sagrado Corazón,1
+LOC,Damiana,1
+LOC,Dejamos,1
+LOC,Desierto,1
+LOC,Dobló,1
+LOC,Domingo,1
+LOC,Dos de Abril,1
+LOC,Duerme,1
+LOC,Duros,1
+LOC,Díos,1
+LOC,Echó,1
+LOC,El Cabezón,1
+LOC,El Escalón,1
+LOC,El Panzón,1
+LOC,El Paí,1
+LOC,El Paí Pedroza,1
+LOC,El Príncipe,1
+LOC,El Tripón,1
+LOC,El Venado de las Siete-rozas,1
+LOC,El camino,1
+LOC,Encarnación,1
+LOC,Enmedio,1
+LOC,Enrosca,1
+LOC,Enérgicas,1
+LOC,Escuela Fiscal,1
+LOC,Estremecimiento,1
+LOC,Extendíanse,1
+LOC,Falta,1
+LOC,Filtrándose,1
+LOC,Flora,1
+LOC,Fresno,1
+LOC,Fríos,1
+LOC,Fuerte de San Diego,1
+LOC,Fúlgidas,1
+LOC,Ganaran,1
+LOC,Garmendia,1
+LOC,Gasa,1
+LOC,Getsemaní,1
+LOC,Gila,1
+LOC,Gobernador,1
+LOC,Grandes,1
+LOC,Gritó,1
+LOC,Gualeguay,1
+LOC,Gualeguay-,1
+LOC,Guanatos,1
+LOC,Guardo,1
+LOC,Hacienda de Chinameca,1
+LOC,Haga,1
+LOC,Hazlo.,1
+LOC,Hebrón,1
+LOC,Hotel Jardín,1
+LOC,Huancavelica,1
+LOC,Huarautambo,1
+LOC,Huaraz,1
+LOC,Huayrala,1
+LOC,Huejutla,1
+LOC,Indefensa,1
+LOC,India,1
+LOC,Infectar,1
+LOC,Invierno,1
+LOC,Ir,1
+LOC,Iré,1
+LOC,Istmo de Tehuantepec,1
+LOC,Ixtepec de ida,1
+LOC,Jara,1
+LOC,Jefatura,1
+LOC,Jobo,1
+LOC,Jocó,1
+LOC,Jordán,1
+LOC,Jura,1
+LOC,La Andrómeda,1
+LOC,La Calixta,1
+LOC,La Cautibadora,1
+LOC,La Cruz,1
+LOC,La Florida,1
+LOC,La Joya,1
+LOC,La Madre,1
+LOC,La ciudad,1
+LOC,La costanera,1
+LOC,La ley,1
+LOC,La selva,1
+LOC,Las Cruces,1
+LOC,Las Delicias,1
+LOC,Las Lomas,1
+LOC,Las Torres de Babel,1
+LOC,León,1
+LOC,Llano de los Tepetates,1
+LOC,Llano! A,1
+LOC,Llegaste,1
+LOC,Llenaba,1
+LOC,Llovía,1
+LOC,Llueve,1
+LOC,Lola,1
+LOC,Lomas Valentinas,1
+LOC,Los cráteres del jardín de la república,1
+LOC,Los Ángeles,1
+LOC,Lugares Santos,1
+LOC,Lumbre,1
+LOC,Luna,1
+LOC,Lunero,1
+LOC,Madrid,1
+LOC,Magdalena,1
+LOC,Maldoso,1
+LOC,Malpartida,1
+LOC,Manila,1
+LOC,Mar,1
+LOC,Mar de la Niña,1
+LOC,Matan,1
+LOC,Mauricia,1
+LOC,Maíz,1
+LOC,Me di,1
+LOC,Menos,1
+LOC,Meterlos,1
+LOC,Miahuatlán,1
+LOC,Miguelita de Acatan,1
+LOC,Mimaya,1
+LOC,Minguerí,1
+LOC,Ministerio de Educación,1
+LOC,Miré,1
+LOC,Molida,1
+LOC,Muerto de roer el pasto,1
+LOC,Municipalidad,1
+LOC,Médanos,1
+LOC,Métale,1
+LOC,Nacimiento,1
+LOC,Narvarte,1
+LOC,Natí,1
+LOC,Navegada,1
+LOC,Neblina,1
+LOC,Nelo,1
+LOC,Neuquén,1
+LOC,Nieves,1
+LOC,Niño de Atocha,1
+LOC,Notables de Villa de Pasco,1
+LOC,Nuestra,1
+LOC,Nuestra Señora de la Salud,1
+LOC,Nápoles,1
+LOC,Ocosingo,1
+LOC,Odonicio,1
+LOC,Oirían,1
+LOC,Ojo,1
+LOC,Olió,1
+LOC,Orán,1
+LOC,Overland,1
+LOC,P. C. Jaulas,1
+LOC,PUILJÁ,1
+LOC,Pabellones,1
+LOC,Pachakutek,1
+LOC,Palacio Industrial de Massachusetts,1
+LOC,Palacitos,1
+LOC,Paqui,1
+LOC,Parises de Francia,1
+LOC,Parásitas,1
+LOC,Pasco,1
+LOC,Pasé,1
+LOC,Patagonia,1
+LOC,Pataleaba,1
+LOC,Pataleó,1
+LOC,País,1
+LOC,Pegada,1
+LOC,Peralvillo,1
+LOC,Pescador,1
+LOC,Pesebre,1
+LOC,Peñón,1
+LOC,Pilcomayo,1
+LOC,Pioquinto Lepe,1
+LOC,Pior,1
+LOC,Pirayú,1
+LOC,Piura,1
+LOC,Plaza de Armas de Abancay,1
+LOC,Pozo Valencia,1
+LOC,Prattville,1
+LOC,Primavera,1
+LOC,Quintana Roo,1
+LOC,Quédese,1
+LOC,Quítela,1
+LOC,Rancho del Guajolote,1
+LOC,Rebuscó,1
+LOC,Recién,1
+LOC,Redimirse,1
+LOC,Regadillos de Juan Rosendo,1
+LOC,Regina,1
+LOC,Regresé,1
+LOC,Repantigado,1
+LOC,Residían,1
+LOC,Reyes,1
+LOC,Rocamora,1
+LOC,Rogaré,1
+LOC,Rota,1
+LOC,Ruruc,1
+LOC,Sacaba,1
+LOC,Sacayón,1
+LOC,"Sacro Fuego… El corifeo: Bendito eres, Señor",1
+LOC,Sacsayhuaman,1
+LOC,Sahara,1
+LOC,Salíamos,1
+LOC,Samaría,1
+LOC,San Antonio,1
+LOC,San Caralampio y la Virgen del Perpetuo Socorro,1
+LOC,San David,1
+LOC,San Diego,1
+LOC,San Miguel Acatan,1
+LOC,San Salomón,1
+LOC,Santa Cruz,1
+LOC,Santa Madre Iglesia,1
+LOC,Santa Rosa,1
+LOC,Santa Sofía de la Piedad,1
+LOC,Santiago de Cuba,1
+LOC,Santo Domingo de Guzmán,1
+LOC,Santo Sepulcro,1
+LOC,Santuario del Señor de Plateros,1
+LOC,Seca,1
+LOC,Segovia,1
+LOC,Sevilla,1
+LOC,Señora,1
+LOC,Sigues,1
+LOC,Siloe,1
+LOC,Sorprendió,1
+LOC,Suavísimos,1
+LOC,Subían,1
+LOC,Susana,1
+LOC,Tabasco,1
+LOC,Tacubaya,1
+LOC,Tapaba,1
+LOC,Tapachula,1
+LOC,Tebikuary. Mojé,1
+LOC,Tembleque,1
+LOC,Terreno barroso,1
+LOC,Tocho,1
+LOC,Tocó,1
+LOC,Torres de Babel,1
+LOC,Torreón,1
+LOC,Totache,1
+LOC,Traerás,1
+LOC,Tragársela,1
+LOC,Tropieza,1
+LOC,Tupida,1
+LOC,Tzajal-hemel,1
+LOC,Tápate,1
+LOC,Tívoli del Elíseo,1
+LOC,Tómese,1
+LOC,Vagaba,1
+LOC,Vagaron,1
+LOC,Valencia,1
+LOC,Valle de Puebla,1
+LOC,Venado de las Siete-rozas,1
+LOC,Vendremos,1
+LOC,Venus,1
+LOC,Verano,1
+LOC,Vienen del Norte,1
+LOC,Vienes,1
+LOC,Vientres,1
+LOC,Vine,1
+LOC,Vino,1
+LOC,Volteaban,1
+LOC,Winiktón,1
+LOC,Ya,1
+LOC,Yanacancha,1
+LOC,Yanamate,1
+LOC,Yanamate grande,1
+LOC,Yarusyacán,1
+LOC,Yuracancha,1
+LOC,Zorra,1
+LOC,acciona,1
+LOC,acre,1
+LOC,apisoné,1
+LOC,archivolta,1
+LOC,babia,1
+LOC,befa,1
+LOC,bermejos,1
+LOC,birriondez,1
+LOC,capilla de Getsemaní,1
+LOC,carretón del Panadero,1
+LOC,casa blanca,1
+LOC,caserío de Patibamba,1
+LOC,castilla,1
+LOC,ciénaga grande,1
+LOC,columpio,1
+LOC,cometa Halley,1
+LOC,cosquisol,1
+LOC,del Sur,1
+LOC,departamento Gualeguaychú,1
+LOC,departamento de Gualeguay,1
+LOC,departamento de Gualeguaychú,1
+LOC,derredor de la glorieta,1
+LOC,despedazaran,1
+LOC,el guato,1
+LOC,estero… No,1
+LOC,flaca Baracoa,1
+LOC,florida,1
+LOC,güisquil,1
+LOC,iglesia de Santa Cruz de las Cruces,1
+LOC,inutilizarla,1
+LOC,isleta de samuhúes,1
+LOC,la luna,1
+LOC,la mancha,1
+LOC,levante,1
+LOC,los Reyes,1
+LOC,los Trujillo,1
+LOC,luna,1
+LOC,mar Pacífico,1
+LOC,mar de la Niña,1
+LOC,mar gris del desierto,1
+LOC,mar verde del trópico,1
+LOC,mar! Todas las niñas,1
+LOC,mar. Caminos,1
+LOC,mar. Eran,1
+LOC,milperío,1
+LOC,mira,1
+LOC,montes de Ilóm,1
+LOC,nubécula de luciérnagas,1
+LOC,panllevar,1
+LOC,parque… Por,1
+LOC,paso de santa,1
+LOC,pedorro Arutingo,1
+LOC,pico! Todo,1
+LOC,plaza de Armas,1
+LOC,provincia de Yanahuanca,1
+LOC,puente Pellegrini,1
+LOC,rancherío,1
+LOC,reiniciarían,1
+LOC,revuela salamanca,1
+LOC,tajo,1
+LOC,taumaturga,1
+LOC,terruñero,1
+LOC,torre Eiffel,1
+LOC,tu Salvador,1
+LOC,Ése,1
+LOC,Újule,1
+LOC,Úrsula,1
+LOC,–,1
+MISC,Ahora,40
+MISC,Dios,39
+MISC,Natividad,17
+MISC,Nadie,15
+MISC,Angélica,11
+MISC,Me,11
+MISC,El sol,9
+MISC,Nosotros,9
+MISC,Les,8
+MISC,Alguien,7
+MISC,Atanasia,7
+MISC,De entrada,7
+MISC,A sus hijos —mis tíos—,6
+MISC,Jesusito,6
+MISC,Niña,6
+MISC,Salu’í,6
+MISC,Alabado de la Sangre de Cristo,5
+MISC,Añuco,5
+MISC,Bueno,5
+MISC,Cielos de natas,5
+MISC,Con ambas manos,5
+MISC,El camino,5
+MISC,El consuelo,5
+MISC,El río,5
+MISC,Los hombres,5
+MISC,Mi mayor ilusión,5
+MISC,No; yo sé que tú piensas,5
+MISC,Personero,5
+MISC,Revolución,5
+MISC,Sin embargo,5
+MISC,Tú,5
+MISC,la Biblia,5
+MISC,Al cuarto día,4
+MISC,Aquí la costumbre,4
+MISC,Bajo,4
+MISC,Cumbre de María Tecún,4
+MISC,El bastón rojo del Lugar de los Mantenimientos,4
+MISC,Las caras,4
+MISC,Lo malo,4
+MISC,Lo que más me gustaba oírle,4
+MISC,Los brujos de las luciérnagas,4
+MISC,Los invencibles,4
+MISC,Mas,4
+MISC,Mi abuelo iba dándome razón,4
+MISC,No recuerdo por qué ni para qué,4
+MISC,Obra Espiritual,4
+MISC,Pero a la vez que me,4
+MISC,Un fraile,4
+MISC,Vi,4
+MISC,Y él:,4
+MISC,Ya verá usted que en cuanto tengan que agradecernos eso,4
+MISC,Yo acompañaba a mi abuelo,4
+MISC,Ah borracho,3
+MISC,"Ahí vivimos, padre…",3
+MISC,Cantaban las cigarras,3
+MISC,De modo,3
+MISC,"De pronto, un hombre",3
+MISC,Defe,3
+MISC,Dios mío,3
+MISC,El cielo,3
+MISC,El clavecín,3
+MISC,El concierto de nombres dados a los ranchos —bien que algunos vecinos les conserven sus denominaciones primitivas,3
+MISC,El correo salió de la aldea «Tres Aguas,3
+MISC,El hermanito dueño del codiciado barco en la botella de cristal,3
+MISC,El quinto día,3
+MISC,El silencio,3
+MISC,Entre las agujas de una puerta tranquera,3
+MISC,Estoy aquí,3
+MISC,Gallinas,3
+MISC,Génesis,3
+MISC,Hombre,3
+MISC,Infancia y destino,3
+MISC,La comadrona,3
+MISC,Las casucas anegadizas,3
+MISC,Lo certero,3
+MISC,Los de acá,3
+MISC,Los gavilanes,3
+MISC,Los que iban en busca de historias,3
+MISC,Mejor pensado,3
+MISC,Mi papá,3
+MISC,Mire,3
+MISC,Mucha luz en las tribus,3
+MISC,Nadie como mi abuelo,3
+MISC,No les vio la cara a los invitados,3
+MISC,Nochebuena,3
+MISC,Odisea,3
+MISC,Olegario-,3
+MISC,Peluca,3
+MISC,Por eso los niños chiquitos,3
+MISC,Querrás,3
+MISC,Ranchos,3
+MISC,Romería del Segundo Viernes,3
+MISC,Semana Santa,3
+MISC,Sistema,3
+MISC,Sí,3
+MISC,Sólo el gavilán,3
+MISC,Taco,3
+MISC,Tapona,3
+MISC,Tentación,3
+MISC,Todavía,3
+MISC,Un sentimiento extraño,3
+MISC,Una agencia del banco agrícola,3
+MISC,Y al pie de los vasos de horchata,3
+MISC,Y el sexto día dijo Dios,3
+MISC,Y le digo más: quizás algún día,3
+MISC,Y los del norte,3
+MISC,Y yo:,3
+MISC,Y él,3
+MISC,Y él: ¿,3
+MISC,Ya,3
+MISC,Yo,3
+MISC,Yo sé bien la historia de «La Cerro,3
+MISC,la Niña,3
+MISC,secretaría de Agricultura,3
+MISC,¿No has tentado la herida del barranco,3
+MISC,Ésos,3
+MISC,6 DE JULIO,2
+MISC,A cada relámpago,2
+MISC,A esos ejemplos me refiero,2
+MISC,A la mañana siguiente,2
+MISC,A los campesinos,2
+MISC,A los costados del camino,2
+MISC,A medida que se echaba encima el tiempo de aguas,2
+MISC,A mí lo que más me gustaba de la paseada,2
+MISC,A mí me,2
+MISC,Agua del Perro,2
+MISC,Ah,2
+MISC,Ah!,2
+MISC,Ahorita,2
+MISC,"Ahí, bajo sus bóvedas",2
+MISC,Al despertar,2
+MISC,Al ojo del amo engorda el caballo,2
+MISC,Al otro día,2
+MISC,Al pescado que se duerme,2
+MISC,Al recorrerse las nubes,2
+MISC,Algo así como un gusano enroscado a la espalda de la Piojosa Grande,2
+MISC,Algo quedó faltándole al pueblo,2
+MISC,Alicia,2
+MISC,Antiguo Testamento,2
+MISC,Apariencia de pájaro y fortaleza de mezquite,2
+MISC,Aquel olor la enervaba,2
+MISC,"Aquí mismo, y entre cristianos respetables",2
+MISC,Así golpea y resopla,2
+MISC,Así quedó mi alma negra,2
+MISC,Aupó a la muía,2
+MISC,Años después,2
+MISC,Aún era temprano no solo para ir en busca del tacho,2
+MISC,Bendita eres porque no tienes ojos,2
+MISC,Bien a bien le doy la razón,2
+MISC,Bonita,2
+MISC,Bárbaras,2
+MISC,CARTAS,2
+MISC,Cerca,2
+MISC,Cerca del refugio,2
+MISC,Cercados por ríos de perenne corriente,2
+MISC,Chamuco,2
+MISC,Cierra,2
+MISC,Cierta ocasión le hablaron de no sé,2
+MISC,Como al bajar del tren,2
+MISC,Como no tenía pensamientos,2
+MISC,Comprendió la tragedia,2
+MISC,Comprendí,2
+MISC,Con lo viejo,2
+MISC,Conque,2
+MISC,Cruz,2
+MISC,Cuando salía la luna,2
+MISC,Curandero-Venado de las Siete-rozas,2
+MISC,De aquel pueblo primitivo,2
+MISC,De esta suerte,2
+MISC,De estos restos flotantes nosotros,2
+MISC,De mi hermana no me dejaba bañar,2
+MISC,De pronto él,2
+MISC,De pronto —cuando el duelo,2
+MISC,De un modo u otro esos desalojos quedaban justificados,2
+MISC,Del cielo caían una luz enloquecida,2
+MISC,Dentro de las casas una sensación de gatos con catarro,2
+MISC,Desaparecemos,2
+MISC,Dieciocho hombres,2
+MISC,Dios santo,2
+MISC,Divina Providencia,2
+MISC,Domine,2
+MISC,Dos,2
+MISC,Duran horas,2
+MISC,Durante diez días,2
+MISC,Ejercicios,2
+MISC,El Peluca,2
+MISC,El Sistema,2
+MISC,El Supremo,2
+MISC,El agua se sale del mar,2
+MISC,El amor,2
+MISC,"El anciano lo observó, divertido",2
+MISC,El astro,2
+MISC,El calendario de su interés,2
+MISC,El chico,2
+MISC,El contraste,2
+MISC,El creyente en el ardor de su fe,2
+MISC,El cura,2
+MISC,El decía que nadie,2
+MISC,El desapego del padre,2
+MISC,El doctor,2
+MISC,El entusiasmo de la señorita Estrada papá,2
+MISC,El gajo seco,2
+MISC,El hambre,2
+MISC,El hambre de las cosas viajeras: golondrinas,2
+MISC,El hambre de los ríos,2
+MISC,El hombre,2
+MISC,El humo a la llama,2
+MISC,El instinto de solidaridad,2
+MISC,El mar,2
+MISC,El maíz.,2
+MISC,El mes de agosto de 1960,2
+MISC,El mismo amor,2
+MISC,El méiz,2
+MISC,El padre Nicanor,2
+MISC,El panteón quedaba muy lejos del pueblo,2
+MISC,El pequeño puente de eucaliptos,2
+MISC,El perro ladra y ladra,2
+MISC,El púlpito prometía ahora la Cólera,2
+MISC,El que no conoce a Dios,2
+MISC,El resplandor de los relámpagos,2
+MISC,El sol debía aparecer detrás de la montaña,2
+MISC,El virrey achacoso,2
+MISC,El último que faltaba,2
+MISC,Entonces dice: —Ahora,2
+MISC,Entonces me levanté,2
+MISC,Entraron en la barca,2
+MISC,Entre mi abuelo,2
+MISC,Era inconcebible,2
+MISC,Era un alegato innecesario,2
+MISC,Esa hora,2
+MISC,Escritura,2
+MISC,Ese hombre,2
+MISC,Este cielo,2
+MISC,Este lugar y estas casas,2
+MISC,Estirada,2
+MISC,Gracia de Dios,2
+MISC,Guerra Grande,2
+MISC,Han pasado muchos años,2
+MISC,"Hasta que no pasó todo, me sacaron a mí",2
+MISC,Igual que conmigo,2
+MISC,Ingenuos,2
+MISC,Ja,2
+MISC,Juez,2
+MISC,Juliantico,2
+MISC,Juntas,2
+MISC,Justina? —Sí,2
+MISC,Jué… yegua,2
+MISC,La cara sorprendida de su hijo,2
+MISC,La ciudad,2
+MISC,La delgadez de la luz,2
+MISC,La envolvieron en un petate,2
+MISC,La garra temblorosa de Ludivinia,2
+MISC,La gente,2
+MISC,La guarnición del puerto,2
+MISC,La humedad del pezón con leche,2
+MISC,La libertad que levanta una torre sin fin,2
+MISC,La mayoría de los rancheros están acostumbrados a esta ignorancia,2
+MISC,La mujer,2
+MISC,La pampa,2
+MISC,La pobre piltrafa del Pifanio,2
+MISC,La puerta de Matiana,2
+MISC,La recámara mustia,2
+MISC,La rienda se le resbalaba de las manos,2
+MISC,La sociedad del Sistema de Riego,2
+MISC,La vereda,2
+MISC,La voz del dolor y del deseo,2
+MISC,Las bridas,2
+MISC,Las canoas iban y venían del terraplén,2
+MISC,Las casas,2
+MISC,Las ciudades,2
+MISC,Las cocinas de fierro,2
+MISC,Las gallinas,2
+MISC,Las generaciones han perdido la memoria de cuando,2
+MISC,Las manos huesudas,2
+MISC,"Las manos, brazos, piernas, rostro y la piel entera",2
+MISC,Las mujeres,2
+MISC,Las orejas de tuza de los conejos amarillos,2
+MISC,Lejos,2
+MISC,Librados,2
+MISC,Ligero,2
+MISC,Lluvia! ¡La Piojosa Grande,2
+MISC,Lo Que Está,2
+MISC,Lo cierto,2
+MISC,Lo que no ha podido aclararse nunca,2
+MISC,Lo único que nunca le gustó,2
+MISC,Los camiones,2
+MISC,Los campesinos se obstinaban,2
+MISC,Los compadres,2
+MISC,Los dos,2
+MISC,Los gringos,2
+MISC,Los grises,2
+MISC,Los manchones de humedad de las paredes agradaban a la vieja,2
+MISC,Los mensajeros de los bichos,2
+MISC,Los mismos hombres,2
+MISC,Los pies descalzos,2
+MISC,Los precipicios,2
+MISC,Los pueblos más cercanos distaban jornadas,2
+MISC,Los pájaros,2
+MISC,Los que no pasaban con desahogo esta prueba de ciega solidaridad,2
+MISC,Los que por primera vez,2
+MISC,Los rayos,2
+MISC,Los senderos habían desaparecido,2
+MISC,Los soldados iban pasando sin fijarse en el cementerio,2
+MISC,Los tres mosqueteros,2
+MISC,Los árboles,2
+MISC,Me afiguro que un,2
+MISC,Me fui al camposanto,2
+MISC,Me gustaba eso de que nada caía del cielo,2
+MISC,Me subía yo a un árbol,2
+MISC,Mejor,2
+MISC,Mi hermana,2
+MISC,Mi mamá era chaparrita y mi papá muy alto,2
+MISC,Mi mayor diversión,2
+MISC,Mi papá era blanco,2
+MISC,Muerte,2
+MISC,Más juntas,2
+MISC,"Más te vale, hijo",2
+MISC,Navidad,2
+MISC,Negro,2
+MISC,Ni tesoros ocultos,2
+MISC,No debe escucharse su rumor cuando el lamento de la tempestad,2
+MISC,No duerman,2
+MISC,No era él,2
+MISC,No eran más que eso: hormigas de la guerra,2
+MISC,No es más que la verdad,2
+MISC,No había pequeños propietarios en la provincia,2
+MISC,No había terminado,2
+MISC,No hay humedad por ningún lado. —Hubo tanta antes,2
+MISC,No hay una persona,2
+MISC,No lo negó.,2
+MISC,No lo recibe Dios,2
+MISC,No logramos gran cosa en la descubierta,2
+MISC,No obstante,2
+MISC,No podía abrir los ojos,2
+MISC,"No porque, sin porque",2
+MISC,No puedo pedir perdón por mentiras,2
+MISC,No se puede detener el curso de las cosas,2
+MISC,No son de esos paisajes distraídos,2
+MISC,No sé qué entiendan por hechicera,2
+MISC,"No, de veras",2
+MISC,Noche,2
+MISC,Opera,2
+MISC,Oriente,2
+MISC,Otra embarcación,2
+MISC,Otro gallo cantara,2
+MISC,Overland,2
+MISC,Para los desterrados,2
+MISC,Paraba el caballo las orejas,2
+MISC,Perdido el rumbo,2
+MISC,Pero al cabo,2
+MISC,Pero el corazón,2
+MISC,Ponía jugo de naranja con ruibarbo,2
+MISC,Popule meus…,2
+MISC,Por eso,2
+MISC,Por eso era fuerte,2
+MISC,Por eso la gente de los pueblos,2
+MISC,Por eso yo la golpeaba,2
+MISC,Por su parte,2
+MISC,Por su pensamiento,2
+MISC,Porque los días,2
+MISC,Primer error,2
+MISC,Providencia,2
+MISC,Puerco cochino —Sinvergüenza,2
+MISC,Quiero,2
+MISC,Qué hielo en las sienes... Cerebro,2
+MISC,REFLEXIONES EN EL COLECTIVO Los sucios zapatos,2
+MISC,Recuerdo,2
+MISC,Regina,2
+MISC,Rodolfito,2
+MISC,Se la hace el automóvil del ingenio,2
+MISC,Se le han ido acumulando las deudas,2
+MISC,Se paraban con gran aplomo,2
+MISC,Se sacudió la mudada nueva,2
+MISC,Se ven,2
+MISC,Según es la hora,2
+MISC,Semanas,2
+MISC,Seminario Conciliar,2
+MISC,Ser Supremo,2
+MISC,Siempre me gustó mañanear,2
+MISC,Sin mi máquina,2
+MISC,Somataba los pies bajo el guarumo,2
+MISC,Son días,2
+MISC,Son los trabajadores,2
+MISC,Su madre la llama,2
+MISC,Sólo el espíritu de Dios,2
+MISC,Tal vez eso era la memoria de los muertos,2
+MISC,Tanto me,2
+MISC,Tendrás mis ojos,2
+MISC,Tocayo me,2
+MISC,Toda la gente,2
+MISC,Todavía mi abuelo,2
+MISC,Todo: las enfermedades de Merced,2
+MISC,Trinidad,2
+MISC,Tumbando,2
+MISC,Tú eres siempre la mariposa,2
+MISC,Un adarme es una cosa muy poquita,2
+MISC,Un día de éstos me voy,2
+MISC,Un pájaro burlón cruzó a ras del suelo,2
+MISC,Un remolino de lodo,2
+MISC,Un trágico silencio,2
+MISC,Una fotografía que transmitiera el olor de la tarde,2
+MISC,"Una tarde, sin ningún motivo",2
+MISC,"Una vez más, la amortajada refluyó a la superficie de la vida",2
+MISC,Unos dicen,2
+MISC,Usebio,2
+MISC,Va,2
+MISC,Vamos,2
+MISC,Varias figuras macilentas,2
+MISC,Ve al Negro,2
+MISC,Ve sobre los carbones los ojos oscuros de Natí,2
+MISC,Verdad que la noche,2
+MISC,Viva México,2
+MISC,Y el palo,2
+MISC,Y el sudor,2
+MISC,Y el suelo de este país,2
+MISC,Y en efecto,2
+MISC,Y en los oficiales ya maduros,2
+MISC,Y miraban con expresión distinta,2
+MISC,Y otro paso padecí,2
+MISC,Y otros –dijo,2
+MISC,Y yo le respondo,2
+MISC,Yo era el nieto consentido de mi abuelo,2
+MISC,Yo estaba matriculado en el,2
+MISC,Yo me arrimé junto de mi papá,2
+MISC,Yo me hago cruces luchando,2
+MISC,Yo me limpiaba las lagañas,2
+MISC,Yo me sentía nadar entre el sudor,2
+MISC,Yo nunca les he tenido miedo a los temblores porque los sentí desde chica,2
+MISC,Yo tendré los tuyos,2
+MISC,bostezarás,2
+MISC,la biblia,2
+MISC,te expondrás,2
+MISC,tú sabrás,2
+MISC,¿A,2
+MISC,Última batalla,2
+MISC,Último enemigo,2
+MISC,!... Azul,1
+MISC,........................................................... y yo te quisiera esclava,1
+MISC,31 DE DICIEMBRE,1
+MISC,A cada tentativa suya,1
+MISC,A casa no vinieron esos brutos,1
+MISC,A dos leguas de allí,1
+MISC,A ella,1
+MISC,A ella la llevaban,1
+MISC,A espaldas suyas,1
+MISC,A fuerza de dolor,1
+MISC,A la derecha del pasadizo,1
+MISC,A la gente,1
+MISC,A la india,1
+MISC,A la luz de los relámpagos,1
+MISC,A la orilla de un arroyo,1
+MISC,A las chicherías,1
+MISC,A los costados del cuero de vaca,1
+MISC,A los lados de las vías,1
+MISC,A los niños los cautiva,1
+MISC,A los vecinos que se les,1
+MISC,"A mano, la semilla",1
+MISC,A media legua,1
+MISC,A medida que crecían,1
+MISC,A medida que había tratado de convencer a los demás sobre la mera apariencia de los hechos,1
+MISC,A medida que se alejaban de Belén,1
+MISC,A mí nadie me lo dijo,1
+MISC,A prudente distancia,1
+MISC,A su lado,1
+MISC,A su regreso,1
+MISC,A sus espaldas mueren el tic-tac,1
+MISC,A sus lugares los reconozco yo porque sólo en mí,1
+MISC,A todo lo que tiene veneno,1
+MISC,A todos admiraba por,1
+MISC,A todos los hijos y nietos,1
+MISC,A través de la envoltura de la mediunidad,1
+MISC,A través de los cristales,1
+MISC,A un mensajero,1
+MISC,A usted le remito una hija y le remito a estas mujeres,1
+MISC,A veces,1
+MISC,A veces los fuereños no entienden mi cansancio ni mi polvo,1
+MISC,A veces no veo más remedio,1
+MISC,A veces se le antojaba que iban muertos los cuatros en la caja rodante de la carrera,1
+MISC,A veces son muertos frescos,1
+MISC,A veces subíamos hasta la cubierta para ver el mar y me pegaba bonito,1
+MISC,A veces veían pasar a los dictadores de ida,1
+MISC,"A veces, viéndote en el marco verde",1
+MISC,A éstos no se les elucidaba del todo por qué el patrón dejaba de ir al solúnico,1
+MISC,Abran. Yo y no sólo yo,1
+MISC,Abre,1
+MISC,Acorralada,1
+MISC,"Activa, menuda",1
+MISC,"Acá, fuera de los endeudados y de los que les tienen miedo a sus vociferaciones",1
+MISC,Adelante aguardan las montañas,1
+MISC,Adelante de la calesa,1
+MISC,Adelita,1
+MISC,Adentro,1
+MISC,Adiós!,1
+MISC,Adiós! Que el Señor te bendiga,1
+MISC,"Adiós, padre!",1
+MISC,Afición,1
+MISC,Agujerábamos,1
+MISC,Ah qué mi Dios,1
+MISC,Ahora todos los peones,1
+MISC,Al amanecer,1
+MISC,"Al amanecer, gruesas gotas de lluvia",1
+MISC,Al cruzar el río,1
+MISC,Al desplazarse el vehículo un aire fresco y agradable,1
+MISC,Al día siguiente,1
+MISC,Al día siguiente de su huida,1
+MISC,Al exhalar el último aliento de las secas,1
+MISC,Al fin,1
+MISC,Al final de una cuesta,1
+MISC,Al modo de algunos animales salvajes,1
+MISC,Al paso de la calesa,1
+MISC,Al paso por,1
+MISC,Al principio me dijo cosas,1
+MISC,Al rato,1
+MISC,Al regresar del camposanto,1
+MISC,Al resplandor de los faros,1
+MISC,Al sargento le costaba expresarse en castellano,1
+MISC,Al terminar el “segundo plato,1
+MISC,"Al verla, iluminada por rayos rojos",1
+MISC,Al verlo,1
+MISC,Al verlos esperar codo a codo la muerte,1
+MISC,Alazana,1
+MISC,Algo los abandonaba,1
+MISC,Algo tiene que cambiar,1
+MISC,Alguien les murmuraría,1
+MISC,Alguien preguntó con timidez: —¿Es Dios?,1
+MISC,Algunas causaron asombro: eran de no creerse,1
+MISC,Algunas familias lo hicieron y,1
+MISC,Algunos brazos vegetales,1
+MISC,Algún día,1
+MISC,Algún día el árbol desangrado,1
+MISC,"Alicia, reza",1
+MISC,Allá atrás,1
+MISC,Allá los que trafican con hierbas misteriosas,1
+MISC,Allá los tienes contigo,1
+MISC,Allí esperan ruidosos y tenaces los vendedores de ostras,1
+MISC,Allí la oscuridad,1
+MISC,Allí la policía,1
+MISC,Allí le sacó el fusil,1
+MISC,Allí me enojé,1
+MISC,Allí me planté como perra enojada,1
+MISC,Allí sonó aquel ruido,1
+MISC,Amar a Dios,1
+MISC,Amoité,1
+MISC,Amor,1
+MISC,Amor de árbol,1
+MISC,Ampliada por don Epifanio,1
+MISC,Andan en grupos,1
+MISC,Angélica y el Primo,1
+MISC,Angélica. Supongo,1
+MISC,Ante la impavidez de don,1
+MISC,Ante vuestra faz,1
+MISC,Anticristo,1
+MISC,Apartados de otros no alzamos en nuestro puño,1
+MISC,Apenas el coche,1
+MISC,Aplastado,1
+MISC,Apoyé mi cabeza en el suelo,1
+MISC,Apretando más la memoria,1
+MISC,Aquel fatalismo enciclopédico,1
+MISC,Aquel hombre en su hamaca,1
+MISC,Aquella degradación monótona del verde,1
+MISC,Aquella noche,1
+MISC,Aquí en este rincón,1
+MISC,Aquí estoy todavía dando guerra,1
+MISC,Aquí hay algo malo,1
+MISC,Aquí las hacen con molde,1
+MISC,Aquí traigo dinero,1
+MISC,Aquí y allá,1
+MISC,Asegún,1
+MISC,"Asombro porque los vio juntos, abrazados",1
+MISC,Así,1
+MISC,Así creó Dios al hombre al sexto día… Nuevamente el pecado de silencio,1
+MISC,Así digo a mis hermanos matacos,1
+MISC,Así el protector,1
+MISC,Así en los ojos,1
+MISC,Así es como,1
+MISC,Así es de que uno,1
+MISC,Así ese viaje,1
+MISC,Así matarán a 1,1
+MISC,Así se estén muriendo de hambre,1
+MISC,Atrás de la pared,1
+MISC,Auténtica,1
+MISC,Avanza,1
+MISC,Aves,1
+MISC,Aves? ¿Agua voladora?,1
+MISC,Avispas negras,1
+MISC,Años,1
+MISC,Aún me tiende el jarro de lata,1
+MISC,Aún más remoto,1
+MISC,Batalla de Asunción Un hombre,1
+MISC,Batido por las hojas secas,1
+MISC,Bendito porque en su entraña removida,1
+MISC,Beneficencia-,1
+MISC,Bicho feo… feo…,1
+MISC,Bonita mujer! No,1
+MISC,Brotan unas de otras,1
+MISC,Broten,1
+MISC,Buenas batallas,1
+MISC,"Bueno, bueno…",1
+MISC,Buenos días les dé Dios,1
+MISC,Buscando algo con que llenar sus horas muertas Gastón,1
+MISC,Busqué raíces,1
+MISC,Caceré,1
+MISC,Cadáver al sol chorreando aceites y sudor,1
+MISC,Calistro,1
+MISC,Caminos grises me corren al lado,1
+MISC,Canelo,1
+MISC,Cansado de buscar,1
+MISC,Cantos de guerra,1
+MISC,Carajo! —gritó,1
+MISC,Caray,1
+MISC,Carmen,1
+MISC,Cartuchos,1
+MISC,Cascos de metralla llueven a sus pies inmóviles,1
+MISC,Castidad,1
+MISC,Causa tristeza,1
+MISC,Cavamos,1
+MISC,Cayó en un pozo de quién sabe cuántas varas de profundidad,1
+MISC,Caían al fuego,1
+MISC,Cañones,1
+MISC,Cerca de un takurú,1
+MISC,Cerco circundó,1
+MISC,Cerré los ojos,1
+MISC,Chaco,1
+MISC,Chonita,1
+MISC,Cielo negro,1
+MISC,Cielo?,1
+MISC,Cigarra cantadora que muere y la Hormiga,1
+MISC,Cincuenta manos —peleando— se apoderaron de las campanas,1
+MISC,Ciudades,1
+MISC,Colgado de los dientes,1
+MISC,Colgó la sotana,1
+MISC,Colores,1
+MISC,Comida,1
+MISC,Como al silbo de su pastor,1
+MISC,Como antes,1
+MISC,Como aquella mañana en que,1
+MISC,Como año con año,1
+MISC,Como cualquier árbol,1
+MISC,Como cuando entra la muerte con el adormecimiento —a pedazos— del cuerpo,1
+MISC,Como el sol de los náufragos y luna,1
+MISC,Como el trapiche,1
+MISC,Como esas cicatrices pálidas,1
+MISC,Como esos puercos,1
+MISC,Como la masa de agua subterránea que rompe un día la horadada hoja de roca,1
+MISC,Como los balazos,1
+MISC,Como los niños... Ya los recuerdos,1
+MISC,Como los soldados,1
+MISC,Como no lograban levantarse del suelo,1
+MISC,Como para detenerlas puso la mano sobre la boca de Idolina,1
+MISC,Como ratones,1
+MISC,Como remate,1
+MISC,Como si de un palo en la cabeza,1
+MISC,Como si en el mismo concierto —triunfal y macabro— la elevasen al cielo,1
+MISC,Como si los años,1
+MISC,Como si tu sueño,1
+MISC,Como sonámbula,1
+MISC,Como todas las cosas buenas,1
+MISC,Como todos los años,1
+MISC,Como yo no iba a trabajar a ninguna casa,1
+MISC,Con cautela de asaltantes bragados,1
+MISC,Con decirle que muchos de los que allí,1
+MISC,Con el dinero,1
+MISC,Con ese hábito gris,1
+MISC,Con estrépito en grande,1
+MISC,Con la cinta,1
+MISC,Con la espalda desgastó el tronco cascarudo del amate,1
+MISC,Con las hijas mujeres,1
+MISC,Con las vías el pueblo,1
+MISC,Con los Serafines,1
+MISC,Con los dedos,1
+MISC,Con los hacendados no hay trato,1
+MISC,Con luz desconocida,1
+MISC,Con menos precisión ahora,1
+MISC,Con palas y machetes,1
+MISC,Con piedras la golpean,1
+MISC,Con razón nadie,1
+MISC,Con un palo acomodé las brasas,1
+MISC,Con un pie descalzo,1
+MISC,Confianza,1
+MISC,Conociendo los palos,1
+MISC,Conquistó,1
+MISC,Constitución de la República del Perú,1
+MISC,Contagiada,1
+MISC,Contigo,1
+MISC,Contra los peligros de irritar a la mayoría de mis paisanos,1
+MISC,Contra los picos del acantilado,1
+MISC,Corona,1
+MISC,Correo-Coyote,1
+MISC,Correo-coyote,1
+MISC,Corte Celestial,1
+MISC,Cor… cor… cor…,1
+MISC,Crecen las gotas de agua,1
+MISC,Creo entonces,1
+MISC,Creo que ha perdido el juicio,1
+MISC,Creo que nunca volvimos a pasar por allí,1
+MISC,Creíase feliz,1
+MISC,Cristo del aire,1
+MISC,Cristo leproso,1
+MISC,Cruzábamos,1
+MISC,Crímenes ¿cuándo?,1
+MISC,Cual,1
+MISC,Cuando hay multitud no,1
+MISC,Cuando me fui,1
+MISC,Cuando salgas,1
+MISC,Cuando yo,1
+MISC,Cuaresma,1
+MISC,Cuatro días,1
+MISC,Cuatro días y cuatro noches sin dormir,1
+MISC,Cuatro mujeres casadas iban conmigo,1
+MISC,Cumbre de María Tecún.,1
+MISC,Curandero-Venado,1
+MISC,Cómo beben su agua,1
+MISC,Cómo iba a ver,1
+MISC,Cómo?,1
+MISC,Dame fuego,1
+MISC,Dame la mano,1
+MISC,Dame nicle,1
+MISC,De San Cristóbal,1
+MISC,De acuerdo con los cálculos,1
+MISC,De ahí provenía mi deterioro. «¡Ah,1
+MISC,De allá para acá,1
+MISC,De allí de Durango,1
+MISC,De allí era posible contemplar un miserable panorama de ranchos desperdigados y sin orden,1
+MISC,De allí solía arrancar.,1
+MISC,De allí también surgía un olor descompuesto y pantanoso,1
+MISC,De aquel viaje,1
+MISC,De cómo ellos pelearon para defenderlas,1
+MISC,De día era pasadero,1
+MISC,De ese francés,1
+MISC,De espaldas al camino por donde jineteaba,1
+MISC,De feria en feria,1
+MISC,De golpe,1
+MISC,De la antigua ciudad alambrada,1
+MISC,De la existencia rotunda,1
+MISC,De la noche a la mañana,1
+MISC,De la región de los pueblos,1
+MISC,De las carcomidas paredes emergían tallos de helechos salvajes y amambay,1
+MISC,De las manos se le caían las caricias,1
+MISC,De lejos se oía,1
+MISC,De lo más sumergido y entrañable de la sensación,1
+MISC,De los inmensos territorios,1
+MISC,De los que dicen,1
+MISC,"De modo de cuando la taba salió, el hombre",1
+MISC,De modo que dotó de herramientas de desmonte y armas,1
+MISC,De nada me había valido. Amalia,1
+MISC,De noche la sierra,1
+MISC,De nuestros pecados,1
+MISC,De otra suerte,1
+MISC,De otro modo ¿,1
+MISC,De pronto arreciaba el crepitar de la fusilería y de las automáticas marcando detrás del monte la imprecisa línea de batalla,1
+MISC,De pronto eran,1
+MISC,De pronto se inclinó sobre uno de ellos,1
+MISC,"De pronto,",1
+MISC,"De pronto, sobre el tumulto de las voces",1
+MISC,De regreso a casa,1
+MISC,De regreso de Pisigüilito,1
+MISC,De repente las viejas semillas,1
+MISC,De repente lo vieron estallar en una explosión de agua,1
+MISC,De repente se quedó sin pasos,1
+MISC,De repente tengo muchos años... ¿,1
+MISC,De su mortal inercia vino,1
+MISC,De tanto desear el agua la soñaban,1
+MISC,De tanto en tanto,1
+MISC,De tanto en tanto la oía quejarse a ella despacito,1
+MISC,De tener un hijo la Borrada,1
+MISC,De todo eso entresacaba ella tristezas imprecisas,1
+MISC,De todos los fantasmas,1
+MISC,De todos los hermanos,1
+MISC,De todos modos,1
+MISC,De un saquito de piel de iguana,1
+MISC,De una generación,1
+MISC,De una sola patada,1
+MISC,De vez en cuando,1
+MISC,De vez en vez,1
+MISC,Debajo de la carátula dorada,1
+MISC,Debe cumplir.,1
+MISC,Debe decirse que don Román,1
+MISC,Debes,1
+MISC,Debilitados,1
+MISC,Defender,1
+MISC,Dejar de tomar,1
+MISC,Del campo,1
+MISC,Del centro de los ángeles,1
+MISC,Del mapa de Europa,1
+MISC,Del negro,1
+MISC,Del otro lado del pedazo de tapia,1
+MISC,Del otro lado del río,1
+MISC,Del techo colgaban trozos de carne seca de res,1
+MISC,Denme,1
+MISC,Dentro de la lengua de polvo las mulas,1
+MISC,Dentro de las cosas oscuras,1
+MISC,Dentro de un tiempo,1
+MISC,Desalojó,1
+MISC,Desclavaban las tablas,1
+MISC,Descontando la Semana Santa,1
+MISC,Desesperada,1
+MISC,Desnudos,1
+MISC,Despreciando la granizada,1
+MISC,Después en el ingenio,1
+MISC,"Detrás, el fardo de troncos",1
+MISC,"Detrás, las frondas y el casco de la hacienda",1
+MISC,Dicen que la Muerte,1
+MISC,Dicen que nosotras somos putas,1
+MISC,Diez no más somos…,1
+MISC,Digo: el milagro,1
+MISC,Dijo,1
+MISC,Dijo a aquel que sabe lo por qué: «Ya no pregunto nada,1
+MISC,Dijo ella si Dios,1
+MISC,Dijo que él era un amigo de los indios,1
+MISC,Dime: ¿,1
+MISC,Dio la vuelta para correr,1
+MISC,Dios de paciencia?,1
+MISC,Dios mío?,1
+MISC,Dios os,1
+MISC,Dios verdadero,1
+MISC,Dios! ¿,1
+MISC,Dios! —el cura,1
+MISC,Dios… Temeroso,1
+MISC,Disparé contra el venado,1
+MISC,Distritos íntegros engulle,1
+MISC,Doce de Diciembre,1
+MISC,Dolor capaz de matar,1
+MISC,Dolor de vacío,1
+MISC,Dolorosa,1
+MISC,Dolorosa de Clamores,1
+MISC,Don Jesusito,1
+MISC,Don Timoteo,1
+MISC,Donde la memoria,1
+MISC,Donde los sacerdotes,1
+MISC,Donde no contamos con garantías,1
+MISC,Dos animales de pelo duro,1
+MISC,Dos hojas estrujadas,1
+MISC,Duele a la hora,1
+MISC,Duerme ahora,1
+MISC,Duermen en catres de bronce,1
+MISC,Déjeme recordar,1
+MISC,Déjenme,1
+MISC,Día a día,1
+MISC,Días vacíos,1
+MISC,Díganme,1
+MISC,EL cometa Halley,1
+MISC,EL sábado nueve de abril,1
+MISC,EN EL MUNDO,1
+MISC,Echaban,1
+MISC,Echaban hiel de vaca en el patio,1
+MISC,Edad Media,1
+MISC,Eh,1
+MISC,Ejercicios…,1
+MISC,El Cerco,1
+MISC,El Correo y el Curandero,1
+MISC,El Demonio,1
+MISC,El Gaspar,1
+MISC,El Gobierno,1
+MISC,El Lebrón,1
+MISC,El Padre Director,1
+MISC,El Rey rubio,1
+MISC,El Ser Supremo,1
+MISC,El Sordo,1
+MISC,El abanico de esquirlas y pedazos del camión,1
+MISC,El abrazo de Regina,1
+MISC,El administrador de Correos,1
+MISC,El agradecimiento debe oler,1
+MISC,El agua ahondaba como lava de fuego sobre la carne viva,1
+MISC,El agua baja de las montañas,1
+MISC,El agua está para el chocolate,1
+MISC,El agua también,1
+MISC,El agua va resucitándole los poros,1
+MISC,El aire cabeceaba tranquilo cuando los sauces y los molles,1
+MISC,El aire caliente,1
+MISC,El aire de Ilóm,1
+MISC,El aire seco rompe obstáculos y distancias a la transverberación,1
+MISC,El aire transparente de la altura,1
+MISC,El andar del cortejo,1
+MISC,El animal cerró los ojos,1
+MISC,El antiguo,1
+MISC,El anuncio del dolor,1
+MISC,El aparejamiento marital de los descendientes,1
+MISC,El apartarse de las decisiones del soberano familiar,1
+MISC,El arranque suave de un automóvil de lujo,1
+MISC,"El arrayán, los lambras",1
+MISC,El avío,1
+MISC,El banquero me quiso tanto que hasta me propuso matrimonio,1
+MISC,El baqueano,1
+MISC,El barro,1
+MISC,El blanquecino,1
+MISC,El bombardeo,1
+MISC,El brazo levantado del muchacho,1
+MISC,El buen corazón,1
+MISC,El cabello grisáceo,1
+MISC,El cajero,1
+MISC,El calor caldeaba su cuerpo,1
+MISC,El camino real,1
+MISC,El camión,1
+MISC,El camposanto olía a pólvora,1
+MISC,El cansancio los entorpece,1
+MISC,El capitán Díaz,1
+MISC,El caso,1
+MISC,El castigo de los caxlanes los alcanza,1
+MISC,El cautivo no tenía ninguna diversión,1
+MISC,El cielo azul,1
+MISC,El cielo desteñido,1
+MISC,El cielo está tan alto,1
+MISC,El cielo invierte los campos: hogueras deslumbrantes al poniente,1
+MISC,El cielo lucía limpio,1
+MISC,El cielo se movía,1
+MISC,El cielo verdinegro,1
+MISC,El colectivo,1
+MISC,El color del pueblo,1
+MISC,El comercio,1
+MISC,El conde de Montecristo,1
+MISC,El congo amarillo,1
+MISC,El coro: Y llena está de tu Gloria,1
+MISC,El coronel,1
+MISC,El coronel Aureliano Buendía,1
+MISC,El coronel Justo Corona,1
+MISC,El cristo,1
+MISC,El crucificado vestía los mismos pantalones sebosos,1
+MISC,El cuadro que la ventana abierta,1
+MISC,El cura anciano,1
+MISC,El cura del poblado de los indios,1
+MISC,El de la banca,1
+MISC,El de las orejas transparentes,1
+MISC,El deber del correo,1
+MISC,El desagradable encuentro,1
+MISC,El dichoso camino de asfalto,1
+MISC,El dos de noviembre,1
+MISC,El día que llegamos repicaban las campanas,1
+MISC,El encuentro,1
+MISC,El entierro no fue triste porque nosotros,1
+MISC,El escrutador,1
+MISC,El escuadrón de republicanos convergía a la Puerta de San Andrés,1
+MISC,El espanto,1
+MISC,El español,1
+MISC,El esqueleto llamado Mongelós tendía el brazo,1
+MISC,El exprimidor,1
+MISC,El farol,1
+MISC,El fresco de la noche,1
+MISC,El fuego,1
+MISC,El fuego trepó y bajó corriendo,1
+MISC,El fuete,1
+MISC,El galope revuelve de barro el agua,1
+MISC,El ganado no supo qué comer,1
+MISC,El general Francisco Rosas,1
+MISC,El gentío se apretujaba en las pilastras,1
+MISC,El gobierno del centro,1
+MISC,El gobierno es el dueño,1
+MISC,El gobierno no ocultó jamás el júbilo,1
+MISC,El golpe fue instantáneo,1
+MISC,El gran Ojo de la Providencia,1
+MISC,El gran río pastor llama,1
+MISC,El grito,1
+MISC,El hambre bajo las talas y algarrobos,1
+MISC,El hambre de Odiseo,1
+MISC,El hambre de los corderos de septiembre y la de los recién nacidos,1
+MISC,El hambre de los picaflores,1
+MISC,El hambre de los pájaros,1
+MISC,El hilo de seda,1
+MISC,El hombre alto,1
+MISC,El hombre continuó sonriendo,1
+MISC,El hombre enterró los utensilios con los restos de comida,1
+MISC,El hombre los contempla desde lejos,1
+MISC,El hombre también,1
+MISC,El hombrecillo del púlpito,1
+MISC,El incendio,1
+MISC,El jardinero anda cerca,1
+MISC,El jardín de la república,1
+MISC,El jardín que en la noche era luminoso y negro,1
+MISC,El jardín siempre,1
+MISC,El jardín sin ti,1
+MISC,El jefe me miró. Nada dijo,1
+MISC,El joven,1
+MISC,El judío errante,1
+MISC,El juego,1
+MISC,El jueves,1
+MISC,El labrador al cielo,1
+MISC,El leñador resopló despertando con todos los sentidos,1
+MISC,El llanto sobre las siembras,1
+MISC,El líquido de un profundo azul de pluma brillante,1
+MISC,El mango tierno me lo,1
+MISC,El menor rasguño a su persona,1
+MISC,El mes entrante,1
+MISC,El miedo los hizo andar con carreras,1
+MISC,El mismo de los antiguos santos,1
+MISC,El mismo puente,1
+MISC,El molle,1
+MISC,El momento,1
+MISC,El motor del Overland,1
+MISC,El movimiento acompasado de las manos,1
+MISC,El muchacho no esperó,1
+MISC,El muchacho se quedó viéndolo nomás,1
+MISC,El mulato,1
+MISC,El mundo,1
+MISC,"El mundo destripado la dejó pasar de antípoda a antípoda, y ella —tercera mujer curiosa",1
+MISC,El nacimiento del último,1
+MISC,El niño que sólo,1
+MISC,El olor a matas,1
+MISC,El orador,1
+MISC,El orden de terror,1
+MISC,El otoño,1
+MISC,El otro día quemó un montón,1
+MISC,El otro muchacho lo contempló sorprendido,1
+MISC,El otro se quedaba durmiendo hasta la tardecita… Juana Rosa,1
+MISC,El padre Rentería,1
+MISC,El padre Valentín,1
+MISC,El paisaje,1
+MISC,El paisano,1
+MISC,El papel aguanta todo,1
+MISC,El parque de Patibamba,1
+MISC,El pastor,1
+MISC,El pequeño tachito de conserva,1
+MISC,El perro anda despacio,1
+MISC,El perro jadeante,1
+MISC,El perro lame sus pies,1
+MISC,El peso del cielo sobre sus hombros de ciego,1
+MISC,El piquete de la custodia,1
+MISC,El polvo,1
+MISC,El preboste de la pastorela,1
+MISC,El presidente de la República,1
+MISC,El primer trastorno serio,1
+MISC,El primero de noviembre una multitud invade el cementerio,1
+MISC,El principio de todo ese infortunio,1
+MISC,El pueblecito,1
+MISC,El pueblo,1
+MISC,El pueblo abrió la boca,1
+MISC,El pueblo se enterró en el campo,1
+MISC,El puesto de sepulturero,1
+MISC,El punto,1
+MISC,El pájaro burlón que regresaba de recorrer los campos,1
+MISC,El que debería salvarlo,1
+MISC,El que hacía de jefe de la montada le echó el caballo,1
+MISC,El que huye de un peligro,1
+MISC,El que lo había prendido,1
+MISC,El que quiere azul celeste,1
+MISC,El que recibía las apuestas lo saludó al pasar,1
+MISC,El rectángulo de la ventana,1
+MISC,El reflejo negro de su sotana,1
+MISC,El reglamento,1
+MISC,El ritmo le iba ganando,1
+MISC,El régimen de propiedad,1
+MISC,El río maldito,1
+MISC,El sargento se encaminó hacia el hospital,1
+MISC,El señor Nicho,1
+MISC,El señor Pedrito,1
+MISC,El señor Tomás,1
+MISC,El señor abuelo,1
+MISC,El señor la,1
+MISC,El sol esta tan bajo,1
+MISC,El sol los cegó,1
+MISC,El sol mataría rápidamente esas flores amarillas y débiles,1
+MISC,El sol pesa dulcemente en sus hombros,1
+MISC,El sol teñía,1
+MISC,El sonido del Apurímac,1
+MISC,El sudor frío le empapaba las axilas,1
+MISC,El sudor va estriando el anca del caballo,1
+MISC,El sudor y el polvo,1
+MISC,El suelo,1
+MISC,El tanque rezuma una lluvia que refresca,1
+MISC,El telegrafista Atanasio Galván,1
+MISC,El terrible,1
+MISC,El tono de las palabras del indio,1
+MISC,El torvo pájaro,1
+MISC,El trato del Padre Reyes,1
+MISC,El tren,1
+MISC,El triángulo es invisible,1
+MISC,El trágico esplendor del sol sobre los campos erosionados,1
+MISC,El tránsito a caballo,1
+MISC,El tío no me,1
+MISC,El usurero sabe de sobra,1
+MISC,El viejo,1
+MISC,El viejo librero,1
+MISC,El viejo no esperaba una coartada de este tamaño,1
+MISC,El viento arrancado por el galope,1
+MISC,El viento bajaba de las montañas en las mañanas de febrero.,1
+MISC,El viento batía su débil cuerpo envolviéndolo en ráfagas calientes y tolvaneras de polvo,1
+MISC,El viento de octubre,1
+MISC,El viento sale de las cuevas,1
+MISC,El viento se llevaba la llovizna cristalizada,1
+MISC,El yaqui asintió,1
+MISC,El yerbal era inmenso.,1
+MISC,El ángel los empujó hasta la puerta,1
+MISC,El árbol de cedrón,1
+MISC,El único capaz de traer los sacramentos,1
+MISC,El único nombre que no prendió,1
+MISC,El único rastro humano,1
+MISC,El “Morelia,1
+MISC,"El, pues, me amaba en esa época",1
+MISC,Ellos andan buscando a un hombre vivo,1
+MISC,Ellos esperan.,1
+MISC,Ellos me hablaban en la idioma,1
+MISC,Ellos mismos,1
+MISC,Empujó,1
+MISC,En menudos,1
+MISC,Encaje y cristal,1
+MISC,Entonces dio otro salto para anticiparse a las predicciones,1
+MISC,Entonces el coronel,1
+MISC,Entonces estalló el griterío,1
+MISC,Entonces lo largamos,1
+MISC,Entonces los colocaba en distintos ranchos,1
+MISC,Entonces los ojos del arpista,1
+MISC,Entonces me di,1
+MISC,Entonces me dijo,1
+MISC,Entonces… Pero no me,1
+MISC,Entre ambos no mediaba otra cosa,1
+MISC,Entre cuatro y cinco,1
+MISC,Entre el follaje,1
+MISC,Entre el sueño de los árboles mojados,1
+MISC,Entre la arena,1
+MISC,Entre la cruz andante,1
+MISC,Entre las dos lagunas emergió el Cerco,1
+MISC,Entre las figuras,1
+MISC,Entre las rocas,1
+MISC,Entre lo verde y lo violeta,1
+MISC,Entre los ranchos vi la cabaña redonda de troncos,1
+MISC,Entre los árboles,1
+MISC,Entre palabras deshilachadas caían voces incendiarias,1
+MISC,Entre tú y yo,1
+MISC,Envuelto en el sarape,1
+MISC,Epifanio,1
+MISC,Epílogo Faros,1
+MISC,Era arbórea y no rocosa,1
+MISC,Era curioso e infantil,1
+MISC,Era curioso —dijo,1
+MISC,Era de a tiro maje esa señora,1
+MISC,Era de cielo,1
+MISC,Era de veras,1
+MISC,Era el anuncio,1
+MISC,Era el gran convite de la Feria de la Cruz de Santa Cruz de las Cruces,1
+MISC,Era el mismo momento,1
+MISC,Era el suyo un apasionado deseo de inmolación,1
+MISC,Era el único detalle,1
+MISC,Era joven aún,1
+MISC,Era la capacidad de horror,1
+MISC,Era la historia de la familia,1
+MISC,Era la patrulla,1
+MISC,Era la última carta de la revolución,1
+MISC,Era llegado el momento de la entrega y la Borrada,1
+MISC,Era muy sencillo: echarle la gente encima difundiendo sus malas artes en pacto,1
+MISC,Era por la tarde y el sol duro,1
+MISC,Era preciso huir,1
+MISC,Era pues justo que en público,1
+MISC,Era sentir el sufrimiento de no remediar nada y de que el hombre,1
+MISC,Era un grito trepidante y agudo,1
+MISC,Era un maravilloso contador de cuentos,1
+MISC,Era un rastro,1
+MISC,"Era, acaso",1
+MISC,Eran ataúdes,1
+MISC,Eran las cuatro de la tarde,1
+MISC,Eran manos de viejo,1
+MISC,Eran sus hijos,1
+MISC,Eran tres regimientos cuya marcha,1
+MISC,Eran unos preciosos relojes de madera labrada,1
+MISC,Eres tú la que,1
+MISC,Esa lucha de la manigua oscura y el sol ardiente,1
+MISC,Esa mañana nos dio calabazas asadas,1
+MISC,Esa muchacha,1
+MISC,Esa muchacha linda,1
+MISC,Esa muchacha que no tiene camino,1
+MISC,"Esa nariz, sin aire",1
+MISC,Esa noche,1
+MISC,Esa noche durmieron en la abandonada mansión colonial,1
+MISC,Esa que baila,1
+MISC,Esa vieja,1
+MISC,Esas piedras informes,1
+MISC,Escogí bien la semilla,1
+MISC,Escuchó desde la escalera,1
+MISC,Escupía,1
+MISC,Ese sol recién salido,1
+MISC,Eso dices tú,1
+MISC,Eso era lo que debería hacer,1
+MISC,Eso era lo que pensaba,1
+MISC,Eso fue por el tiempo en que murió el hermanito,1
+MISC,Eso le pareció un presagio favorable,1
+MISC,Eso ni quien se los quite,1
+MISC,Eso no es nada —dijo,1
+MISC,Eso no es para ustedes —,1
+MISC,Eso no es ser persona educada,1
+MISC,Eso pensaba mientras echaba a golpes al Lucho de su casa,1
+MISC,Eso sí fue más duro,1
+MISC,"Eso sí, no pudo haber misa",1
+MISC,Eso verás,1
+MISC,"Eso, eso fue lo que nos perjudicó",1
+MISC,Esos paquetitos,1
+MISC,Esos ruidos,1
+MISC,Esperanza,1
+MISC,Espérame aquí. .-¿Qué crees que sea?,1
+MISC,Espíritu sobre ti flotaba,1
+MISC,Esta casa la construyó mi abuelito,1
+MISC,Esta curiosa escena,1
+MISC,Esta tarde,1
+MISC,Esta vez se trataba de culpar a uno de sus amigos y la señora prefería guardar silencio,1
+MISC,Estando el primer hombre dormido,1
+MISC,Estaré,1
+MISC,Este año ni semillas,1
+MISC,Este año no podré entrar a los Ejercicios de encierro,1
+MISC,Este otro de por acá,1
+MISC,Este padre,1
+MISC,Este proyecto,1
+MISC,"Este suspiró, acomodándose al parecer",1
+MISC,Estoy borracho —dijo,1
+MISC,Estoy leyéndote los ojos,1
+MISC,Estremecido por la visión de otro mundo,1
+MISC,Estructuras,1
+MISC,Eternidad celeste y trágica. ¿,1
+MISC,Faltan nueve minutos,1
+MISC,Figuras lejanas delante de mí,1
+MISC,Flor de Mayo,1
+MISC,Formaban su vecindario,1
+MISC,Francamente era alegre,1
+MISC,Fuera de ellos,1
+MISC,Fácil,1
+MISC,Gallos,1
+MISC,"Gloria, gloria",1
+MISC,Gracias a ella,1
+MISC,Gran cerrojo de hierro,1
+MISC,Gritos remotos,1
+MISC,Grité,1
+MISC,Grité en mi enojo,1
+MISC,Guayabita,1
+MISC,Guiñarás los ojos,1
+MISC,Hacer la luz!,1
+MISC,Hacerse descuartizar,1
+MISC,Hacia el anochecer,1
+MISC,Hacia el fondo estaban las dos cruces solas,1
+MISC,Has,1
+MISC,Hasta dormidas le tenían miedo a la tempestad,1
+MISC,Hasta el día en que un ceristalito del espejo deformante del diablo,1
+MISC,Hasta el final de las guerras,1
+MISC,Hasta el yaqui,1
+MISC,Hasta en el mismo París,1
+MISC,Hasta entonces,1
+MISC,Hasta la esperanza,1
+MISC,Hasta nueve días,1
+MISC,Hasta para eso me mandó a mí,1
+MISC,Hasta que el peso,1
+MISC,Hasta que el pobre pintorzuelo,1
+MISC,Hasta que un día les dijo a sus otros hijos que todo lo que había en la casa,1
+MISC,Hasta que un día viniera ella a las vecindades a traerlo todo de nuevo,1
+MISC,Hasta tus cabellos,1
+MISC,Hasta Úrsula,1
+MISC,Hazme favor de que no nos hagas sufrir,1
+MISC,He aquí que sus pies,1
+MISC,He descansado del vicio de sus remordimientos,1
+MISC,He destruido el techo,1
+MISC,He subido la loma,1
+MISC,Hechos,1
+MISC,Hermanos,1
+MISC,Hija de un,1
+MISC,Hija del Cielo,1
+MISC,Hijos,1
+MISC,Himno anónimo de la Guerra Grande,1
+MISC,Hojas en los tallos,1
+MISC,Hoy amanecieron tres más. ¿,1
+MISC,Hoy ha quedado de el lo que quedó de nuestro rancho,1
+MISC,Hoy los techos de calamina,1
+MISC,Hoy nos íbamos a ir,1
+MISC,Hoy todo parecía inútil,1
+MISC,Héctor!,1
+MISC,Ignoraban,1
+MISC,Igual mataron a los trabajadores de Río Blanco,1
+MISC,Igual que el retumbo del río,1
+MISC,"Igual que usted, don Artemio ...",1
+MISC,Imaginé,1
+MISC,Inconsciente,1
+MISC,Inconsciente del ámbito inquietante en que se movía,1
+MISC,Indios de calzón blanco y sombrero de palma,1
+MISC,Insectos zumbadores,1
+MISC,"Inteligente, agudo pájaro",1
+MISC,Inútil,1
+MISC,Iselda,1
+MISC,Itinerario,1
+MISC,Jamás pedía nada,1
+MISC,Jehovah,1
+MISC,Jesusito? Creí,1
+MISC,"Juicio… El coro: Líbranos, Señor",1
+MISC,Junto al río,1
+MISC,Junto al volante,1
+MISC,Justicia,1
+MISC,Justina,1
+MISC,LAS novelerías,1
+MISC,LIBROS,1
+MISC,La Abuelita,1
+MISC,La Adelita,1
+MISC,La Chispa,1
+MISC,La Cuaresma,1
+MISC,La Madre Ahora,1
+MISC,La Piojosa Grande,1
+MISC,La abrió y siguió hacia el caserío vecino,1
+MISC,La abrió y siguió hacia el caserío vecino.,1
+MISC,La acometió el confuso presentimiento de que algo terrible,1
+MISC,La almohada,1
+MISC,La altura fatiga el corazón,1
+MISC,La armonía de Dios,1
+MISC,La barca del señor Nicho,1
+MISC,La bestia española,1
+MISC,La brisa casi la hacía ondular,1
+MISC,La cabecita del chico,1
+MISC,La cabra tira al monte y el capón al muladar,1
+MISC,La calesa,1
+MISC,La calle del Correo,1
+MISC,La calma,1
+MISC,La calmaban confiando en que promesas de político,1
+MISC,La campanita de las señas,1
+MISC,La cara de Pedro Páramo,1
+MISC,La cara de doña María,1
+MISC,La carga de leña de Casiano,1
+MISC,La carne se hallaba abierta en dos labios,1
+MISC,La casa de esos hacendados,1
+MISC,La casa parece una colmena,1
+MISC,La casa que está junto al puente,1
+MISC,La caña,1
+MISC,La cincha del camino,1
+MISC,La ciénaga grande,1
+MISC,La claridad de la mañana,1
+MISC,La columna estaba sobre una cima aplanada y el desierto de Chihuahua,1
+MISC,La comunidad me dio permiso. —¿,1
+MISC,La conformidad,1
+MISC,La contempló una vez más,1
+MISC,La cuidó con una delicadeza impensada en él,1
+MISC,La decisión,1
+MISC,La decisión de marchar invenciblemente,1
+MISC,La delación del telegrafista,1
+MISC,La devorarían,1
+MISC,La dulce pobreza aldeana,1
+MISC,La esperanza de transformarse en hombres blancos,1
+MISC,La extensión del,1
+MISC,La facultad,1
+MISC,La falta de descendencia,1
+MISC,La familia Torres,1
+MISC,La fatiga cayó sobre las mujeres y los hombres,1
+MISC,La fe,1
+MISC,La flor,1
+MISC,La furia de la búsqueda,1
+MISC,La gente los contempla formando grupos,1
+MISC,La gente los insultaba y amenazaba,1
+MISC,La gente que viene de otras partes,1
+MISC,La gente se echó en busca del asesino,1
+MISC,La gente se indignaba,1
+MISC,La gente soportó inmóvil,1
+MISC,La gorda se agacha,1
+MISC,La guerra,1
+MISC,La había redactado en sánscrito,1
+MISC,La hermana mayor,1
+MISC,La hija del general,1
+MISC,La historia de don Pedro Romo,1
+MISC,La hormiga mira lejos,1
+MISC,La horrible aparición del Demonio Satanás,1
+MISC,La hubiera apachurrado y hecho pedazos,1
+MISC,La huelga fracasó porque sobrevino el terrible éxodo,1
+MISC,La iglesia exhalaba mugre y pobreza,1
+MISC,La implacable,1
+MISC,La implacable memoria de don Epifanio Trujillo,1
+MISC,La inmensidad de la noche,1
+MISC,La joven seguía temblando. —Y dígame,1
+MISC,La juncia,1
+MISC,La lectura de novelas,1
+MISC,La lengua colgando afuera,1
+MISC,La lluvia sigue cayendo sobre los charcos,1
+MISC,La lluvia tiraba a cordel sus rayas verticales y no era lluvia sino manto de palabras repetidas,1
+MISC,La luz les,1
+MISC,La madre de Antonia,1
+MISC,La madrugada se extinguía,1
+MISC,La mano de Silvestre,1
+MISC,La mano del trabajador del hierro la ha sentido desmesuradamente fría,1
+MISC,La mano del yaqui,1
+MISC,La manteca,1
+MISC,La masa pesarosa de la noche,1
+MISC,La mañana,1
+MISC,La milpa va altear,1
+MISC,La mirada torva,1
+MISC,La miró,1
+MISC,La misma gente en los andenes,1
+MISC,La mitad de la tarde,1
+MISC,La muerte no era asi para ella,1
+MISC,La muerte no pudo llevárselo,1
+MISC,La mujer de Úrsulo,1
+MISC,La mujer hizo ruido de resquebrajaduras de dientes,1
+MISC,La mujer negra,1
+MISC,La mujer no,1
+MISC,La mujer puso un rostro severo,1
+MISC,La mujer se asombró de haber podido dormir en aquel sitio,1
+MISC,La multitud abrió paso,1
+MISC,La neblina,1
+MISC,La necesidad,1
+MISC,La niebla subterránea no es invencible,1
+MISC,La noche,1
+MISC,La noche aciaga,1
+MISC,La noche cayó de golpe sobre el pueblo,1
+MISC,La noche de la rifa,1
+MISC,La noche del desastre,1
+MISC,La noche descendió sobre el jardín,1
+MISC,La noche era una de ésas radicales que se dan en nuestra latitud,1
+MISC,La noche estaba inmóvil,1
+MISC,La nueva casa,1
+MISC,La papa floreó,1
+MISC,La papa hermoseó,1
+MISC,La peor pobreza,1
+MISC,La perra gris,1
+MISC,La plaza,1
+MISC,La ponderan ante la multitud con voz ronca de fumadores de tabaco fuerte,1
+MISC,La primera luna de la primavera,1
+MISC,La primitiva construcción de los fundadores,1
+MISC,La provincia,1
+MISC,La puerta,1
+MISC,La puerta del pequeño callejón,1
+MISC,La puerta entornada del calabozo,1
+MISC,La puerta semifranca,1
+MISC,La quería,1
+MISC,La realidad era tan agresiva,1
+MISC,La rebasó ella,1
+MISC,La reciben entre himnos fúnebres,1
+MISC,La región encantada,1
+MISC,La religión de los cristeros,1
+MISC,La ruindad de no tener armas,1
+MISC,La sabia jurisprudencia peruana,1
+MISC,La sangre animal,1
+MISC,La sangre del árbol,1
+MISC,La sensación,1
+MISC,La señora Adelina,1
+MISC,La sirena de la veleta,1
+MISC,La soma de Palemón,1
+MISC,La sugestión de su presencia,1
+MISC,La taba daba una vuelta completa,1
+MISC,La tapa del radiador,1
+MISC,"La tarde, el crepúsculo",1
+MISC,La tonada de la,1
+MISC,La torre o columna de la izquierda,1
+MISC,La transición amarga,1
+MISC,La tribu de los tzotziles anda dispersa,1
+MISC,La tuvo un rato entre las manos,1
+MISC,La vegetación fue raleando,1
+MISC,La verdad la viste vos,1
+MISC,La vergüenza no hubiera manchado,1
+MISC,La versión,1
+MISC,La vida,1
+MISC,La vida entera gira alrededor de estos meses,1
+MISC,La vio despeinada,1
+MISC,La voz de la campana resurgía,1
+MISC,La voz del río,1
+MISC,La voz del señor cura,1
+MISC,La voz estalla,1
+MISC,La voz femenina era muy propicia al contraste con los gritos de mi marido,1
+MISC,La voz se le iba llenando de notas falsas,1
+MISC,La yegua de Lorenzo,1
+MISC,La zona para la persecución del ciervo,1
+MISC,Ladrillo a ladrillo,1
+MISC,Largas y pretextos de Trujillo,1
+MISC,Las Tuzas,1
+MISC,Las aguas parecían haberse llevado el paisaje que yo tanto conocía y haber instalado otro en su lugar,1
+MISC,Las agujas de oro traman encajes irreales,1
+MISC,Las alimañas sofocadas por el calor,1
+MISC,Las altas nubes compactas,1
+MISC,Las antiguas amigas de Rebeca,1
+MISC,Las autoridades sólo son chulillos de los grandes,1
+MISC,Las bocas,1
+MISC,Las casas de madera,1
+MISC,Las construcciones de Odiseo,1
+MISC,Las cosas están predestinadas,1
+MISC,Las costumbres,1
+MISC,Las crecientes del arroyo incomunican,1
+MISC,Las curiosas,1
+MISC,Las dos últimas vaquitas,1
+MISC,Las encías de fierro flotan,1
+MISC,Las esperanzas fuéronse,1
+MISC,Las fantasías del viejo hallaban pasto,1
+MISC,Las grandes hojas carnosas,1
+MISC,Las grandes piedras,1
+MISC,Las habitaciones eran grandes,1
+MISC,Las hojas fortalecidas por la lluvia,1
+MISC,Las hojas secas,1
+MISC,Las horas,1
+MISC,Las huellas de senderos y veredas,1
+MISC,Las hélices trituraban fuego puro,1
+MISC,Las luces,1
+MISC,Las lágrimas la envuelven en un velo que borra el mundo y moja su cara entera,1
+MISC,Las mareas,1
+MISC,Las mestizas que no habían salido nunca de esas cuevas llenas de moscas,1
+MISC,Las montoneras vuelven a pulular en los bosques,1
+MISC,Las moscas verdes entran y salen de sus fosas nasales,1
+MISC,Las muchachas iban serias y de prisa,1
+MISC,Las muchachas querían deshacerse de la presencia nauseabunda de su patrona,1
+MISC,Las mujeres se mordían las trenzas,1
+MISC,Las mujeres y las gallinas también peligran,1
+MISC,Las noches de verano en las que antes,1
+MISC,Las nubes gateaban,1
+MISC,Las nubes infecundas empujaban a mayo hacia su fin,1
+MISC,Las ocho letras de la palabra,1
+MISC,Las ordenó,1
+MISC,Las orejas de los conejos amarillos,1
+MISC,Las palabras,1
+MISC,Las palabras amarillas,1
+MISC,Las papayas altas,1
+MISC,Las pinas de los pinos,1
+MISC,Las pirámides los engatusaban,1
+MISC,Las plantas despedían olores húmedos y penetrantes,1
+MISC,Las pocas veces,1
+MISC,Las ramas,1
+MISC,Las ruedas,1
+MISC,Las semivacías caramañolas de los caídos,1
+MISC,Las siluetas de los dos hombres inmóviles,1
+MISC,Las sombras escasas de transeúntes como ánimas,1
+MISC,Las sábanas estaban frías de humedad,1
+MISC,Las temporadas que él pasaba en los palacios de las haciendas,1
+MISC,Las tijeras,1
+MISC,Las tortilleras con el mijo,1
+MISC,Las vaharadas de polvo,1
+MISC,Las velas se consumen,1
+MISC,Las viejas prendas,1
+MISC,Las «tecunas,1
+MISC,Laura,1
+MISC,Layk’a,1
+MISC,Le bastaba con llevar a,1
+MISC,Le contestaban que durante muchos años,1
+MISC,Le dije:,1
+MISC,Le dijeron que eran revolucionarios,1
+MISC,Le dijo a mi mamá,1
+MISC,Le entristeció,1
+MISC,Le interesaba más la literatura,1
+MISC,Le oía contar a mi abuelo,1
+MISC,Le preguntó,1
+MISC,Le preguntó qué había pasado con el proyecto,1
+MISC,Le prometió seguirla,1
+MISC,Le rechinaban los ojos,1
+MISC,Lejos estaba pegando el sol,1
+MISC,"Lejos, gritan los teros transmitiendo sus agrias alarmas",1
+MISC,Lento arrastrarse de culebras,1
+MISC,Les quise decir que aquello era sólo mi estómago engarruñado por las hambres,1
+MISC,Letanías de Todos los Santos,1
+MISC,Levanté,1
+MISC,Leyes de Reforma,1
+MISC,Libre,1
+MISC,Liebritas,1
+MISC,Limpio,1
+MISC,Litigios,1
+MISC,Litis,1
+MISC,Llamo a la muerte,1
+MISC,Llano de lágrimas,1
+MISC,Llega el sol a la cruz del meridiano,1
+MISC,Llegado al triunfo de la primavera,1
+MISC,Llena de admiración,1
+MISC,Lluvia!,1
+MISC,Lluvia! A,1
+MISC,Llévate mil,1
+MISC,Lo acompañará en los días,1
+MISC,Lo avivaron palabras nuevas,1
+MISC,Lo comprendió desde el día en que,1
+MISC,Lo devuelven como debe ser,1
+MISC,Lo digo porque alcancé a ver uno de ellos,1
+MISC,Lo dijeran ya los antepasados de ella,1
+MISC,Lo ensoñó como un Jesucristo,1
+MISC,Lo era por parte de su madre,1
+MISC,Lo estiré al fondo,1
+MISC,Lo habría hecho bailar en un rincón del patio oscuro,1
+MISC,Lo he tomado y me queda como enlodada la boca,1
+MISC,Lo juro,1
+MISC,Lo llamaba a gritos,1
+MISC,Lo miré y me miró.,1
+MISC,Lo mismo les,1
+MISC,Lo más claro,1
+MISC,Lo negro del pezón,1
+MISC,Lo notó don Dionisio,1
+MISC,Lo pinchan con las flechas,1
+MISC,Lo principal era pasarles con cierta solemnidad,1
+MISC,Lo pulió hasta que tomó el color del sol,1
+MISC,Lo que Pedro sabe,1
+MISC,Lo que da coraje no más,1
+MISC,Lo que la bola de consejas,1
+MISC,Lo que más me dolió y,1
+MISC,Lo que perdían en prolongación de besos,1
+MISC,Lo que se debe,1
+MISC,Lo que sus pupilas no alcanzaban estaba en su nariz,1
+MISC,Lo queman vivo,1
+MISC,Lo recuerdo de aquella época,1
+MISC,Lo recuerdo porque nosotros,1
+MISC,Lo salado,1
+MISC,Lo supe ya muy tarde,1
+MISC,Lo sé porque en una videncia,1
+MISC,Lo tomó del cuello propinándole terrible bofetón,1
+MISC,Lo vadeó a pie,1
+MISC,Lo venderían en veinte centavos,1
+MISC,Lo verás desde lejos,1
+MISC,Lo veía de nuevo arrojado del tren a golpes,1
+MISC,Lo vigilaron,1
+MISC,Lo vió en cuclillas entre algunos amigos,1
+MISC,Lo volvieron a tumbar. Entonces,1
+MISC,Lo único que les quedó para vivir,1
+MISC,Lo único que no,1
+MISC,Lo único que notó Fernanda en el hombre,1
+MISC,Loca de desesperación,1
+MISC,Loco,1
+MISC,Los ancianos escuchaban y de toda la peroración,1
+MISC,Los animales,1
+MISC,Los arrieros lo encontraban cerca del Naranjo,1
+MISC,Los años de guerra civil,1
+MISC,Los bienaventurados y los mansos,1
+MISC,Los bramidos del semental,1
+MISC,Los buitres están en un extremo,1
+MISC,Los caballos,1
+MISC,Los cajones abiertos,1
+MISC,Los cargadores y don Justo,1
+MISC,Los cargos duran doce meses,1
+MISC,Los cañaverales,1
+MISC,Los cañaverales reptan las escarpadas laderas,1
+MISC,Los cañones,1
+MISC,Los caños borbotaban,1
+MISC,Los chicos del pueblo,1
+MISC,"Los chicos, desnudos",1
+MISC,Los chuchos,1
+MISC,Los clavos,1
+MISC,Los comicios,1
+MISC,Los compadres caminaban por la vereda,1
+MISC,Los compendia en interminable chorro de refranes,1
+MISC,Los cuadrilleros están,1
+MISC,Los de la costa,1
+MISC,Los de mi región nativa,1
+MISC,Los de oriente,1
+MISC,Los demás la imitaron y juntos,1
+MISC,Los demás tuvimos que conformarnos,1
+MISC,Los disgustados directivos del «Comité,1
+MISC,Los domingos,1
+MISC,Los domingos el mercado,1
+MISC,Los dos reos,1
+MISC,Los duraznillos,1
+MISC,Los días chorreaban sol,1
+MISC,Los elementos de juicio,1
+MISC,Los encontró intactos entre las plantas prehistóricas y los charcos humeantes y los insectos luminosos,1
+MISC,Los ensayes,1
+MISC,Los fieles de Rancas,1
+MISC,Los fugos,1
+MISC,Los garañones de Belén,1
+MISC,Los gubernistas,1
+MISC,Los gusanos,1
+MISC,Los hijos eran tres,1
+MISC,Los hombres bajaron la cabeza,1
+MISC,Los hombres chicos del pantano,1
+MISC,Los hombres con las manos a la espalda,1
+MISC,Los horizontes bailaban como flamas de hoguera,1
+MISC,Los indios desnudos en los ríos,1
+MISC,Los indios esperan. Sienten,1
+MISC,Los internos formaron una especie de cerco tras él,1
+MISC,Los jalones de la muía,1
+MISC,Los kepís de los pelones reverberaban con palidez rojiza,1
+MISC,Los ladrillos estaban rotos,1
+MISC,Los macizos de plátanos,1
+MISC,Los mercaderes —bien envueltos en frazadas de lana,1
+MISC,Los minutos gotean uno sobre otro cayendo en una sideral antigiiedad,1
+MISC,Los miserables,1
+MISC,Los motivos,1
+MISC,Los motivos de distracción,1
+MISC,Los motores,1
+MISC,Los movimientos de Salu’í,1
+MISC,Los mozos le entraban al huatal a machetazos,1
+MISC,Los muertos,1
+MISC,Los más pobres vecinos van pasándola bien,1
+MISC,Los niños,1
+MISC,Los niños reían,1
+MISC,Los nuestros y los del enemigo,1
+MISC,Los ojos de Cecilia,1
+MISC,Los ojos de Nefer van,1
+MISC,Los ojos del hombre,1
+MISC,Los ojos turbios de,1
+MISC,Los otros indios,1
+MISC,Los otros tres no se fijaron,1
+MISC,Los pastos bostezan su aliento de agua,1
+MISC,Los patrones asentían ostensiblemente,1
+MISC,Los pavonados hocicos frotan los restos de ropa,1
+MISC,Los peces de los remansos,1
+MISC,Los pequeños sapos,1
+MISC,Los perdió tanto amor propio,1
+MISC,Los periódicos hablaban de la «fe cristiana,1
+MISC,Los perros de lengua,1
+MISC,Los perros plañen,1
+MISC,Los poderosos no ven las flores,1
+MISC,Los postes del telégrafo,1
+MISC,Los precios no compensaban,1
+MISC,Los presos les daban caza para arrojarlas a los peces,1
+MISC,Los prisioneros,1
+MISC,Los pronósticos del jefe del convoy,1
+MISC,Los pueblos todos,1
+MISC,Los puentes de madera,1
+MISC,Los pájaros cantaban y cantaban,1
+MISC,Los pájaros embalsamados la reconocieron desde dentro de sus fanales,1
+MISC,Los pómulos cobrizos y los andrajos de las chiperas y alojeras,1
+MISC,Los que andan,1
+MISC,Los que bajan a las cuevas subterráneas,1
+MISC,Los que descienden,1
+MISC,Los que hubieran buscado más,1
+MISC,Los que no miraban al capitán miraban la fila de caballos con los tupés doblados,1
+MISC,Los que todavía no la habíamos perdido nos considerábamos afortunados y algo peor aún: superiores,1
+MISC,Los rancheros se conformaban con decir que no les cuadraba ver irse al Macho,1
+MISC,Los ranchitos del borde,1
+MISC,Los ranchos abandonados,1
+MISC,Los rayos de luna,1
+MISC,Los resplandores del sol de la tarde,1
+MISC,Los ricos miserables y estoicos,1
+MISC,Los sacerdotes no se atrevieron a derribar los altares profanos,1
+MISC,Los seis años hace,1
+MISC,Los señores,1
+MISC,Los señores avaros,1
+MISC,Los sin peso,1
+MISC,Los soldados de la guarnición,1
+MISC,Los sucesos,1
+MISC,Los surcos,1
+MISC,Los tapé,1
+MISC,Los toros,1
+MISC,Los trabajos preliminares para la explotación,1
+MISC,Los tres jinetes,1
+MISC,Los trámites podían retrasarse durante años,1
+MISC,Los túmulos de roca escarpada,1
+MISC,Los uniformes,1
+MISC,Los unía aún la soga y caminaban sobre el agua,1
+MISC,Los vaqueros vaciaban bolsas de sal,1
+MISC,Los vecinos,1
+MISC,Los viajeros se detienen y se persignan,1
+MISC,Los viajeros se extrañan de ese camposanto,1
+MISC,Los viejos motores jadeaban,1
+MISC,Los viejos no se acordaban de que hubiera jamás llovido en igual forma,1
+MISC,Los viejos árboles,1
+MISC,Los villistas entraron en la ciudad,1
+MISC,Los zapatazos de los calzados,1
+MISC,Los árboles lavados por el aguacero,1
+MISC,Los únicos,1
+MISC,Los “pasiones,1
+MISC,Luce,1
+MISC,Lucero grande,1
+MISC,Luego me vestí,1
+MISC,Lugar de la Abundancia,1
+MISC,Lugar de los Mantenimientos,1
+MISC,Lunes de Pascua,1
+MISC,Luz de Oriente,1
+MISC,Machojón de granizo!,1
+MISC,Machojón de granizo! Le,1
+MISC,Madama me curó el hombro!,1
+MISC,Maestros de la sorpresa,1
+MISC,Magnífica,1
+MISC,Mala suerte,1
+MISC,Maldita Abuelita!,1
+MISC,Maldito. Nació maldito,1
+MISC,"Maleza, espinos retorciéndose",1
+MISC,Mamachulita,1
+MISC,Manos rudas,1
+MISC,Manto de la Virgen,1
+MISC,Mar del invierno,1
+MISC,Marcelina,1
+MISC,María TecúúúÚÚÚn!,1
+MISC,María TecúúúÚÚÚn!… ¡María TecúúúÚÚÚn!…,1
+MISC,Mas ¡oh indómito poder de la carne! Unas miradas de mujer,1
+MISC,Mazorcas negras de maíz,1
+MISC,Me acompañaron fieles en la vida,1
+MISC,Me acordaré del momento,1
+MISC,Me alegro! —gritó,1
+MISC,Me alimenta con pedazos de víbora,1
+MISC,Me cago en la comunidad,1
+MISC,Me compraba cinco de bolillos y me daba uno por la mañana con una taza de té negro,1
+MISC,Me da bronca,1
+MISC,Me di,1
+MISC,Me dio coraje,1
+MISC,Me duele menos,1
+MISC,Me echan en cara,1
+MISC,Me enterraron en tu misma sepultura,1
+MISC,Me gusta ver rezar,1
+MISC,Me gustaba eso de la pintadera de congo,1
+MISC,Me gustaba porque no tuvimos tempestad,1
+MISC,Me gustaba y lo hice muy bien,1
+MISC,Me hice a un lado y él,1
+MISC,Me largué tras el baqueano,1
+MISC,Me levantaba en el borde del camino,1
+MISC,Me levanté y corrí,1
+MISC,Me lo dijo mi hermano cuando vino a visitarnos en Navidad,1
+MISC,Me lo imagino,1
+MISC,Me quité la ropa,1
+MISC,Me sentí aliviado. —¿Qué sucederá? —me dijo el Peluca,1
+MISC,Me sentía floja,1
+MISC,Me tengo,1
+MISC,Me voy,1
+MISC,Mejor irse,1
+MISC,Mejor ni pienso,1
+MISC,Meme,1
+MISC,Mentalmente me profundizo mucho,1
+MISC,Mentira! Pensó apasionadamente,1
+MISC,Mentira! Pensó apasionadamente Felipa,1
+MISC,Mentiras! No,1
+MISC,Mi abuela era india,1
+MISC,Mi abuelo,1
+MISC,Mi abuelo era de los más empeñosos,1
+MISC,Mi abuelo quería,1
+MISC,Mi alma,1
+MISC,Mi amado,1
+MISC,Mi comadre,1
+MISC,Mi compadre?,1
+MISC,Mi comunidad,1
+MISC,Mi corazón latía,1
+MISC,Mi madrastra,1
+MISC,Mi madre,1
+MISC,Mi madre me decía que,1
+MISC,Mi madrina,1
+MISC,Mi maldición,1
+MISC,Mi mamá cargó al niño muerto,1
+MISC,Mi mamá murió de susto,1
+MISC,Mi marido,1
+MISC,Mi marido decía que no me,1
+MISC,Mi marido no estaba,1
+MISC,Mi papá se enojó porque yo,1
+MISC,Mi suerte,1
+MISC,Milagro de la Bendita Máquina,1
+MISC,Mis dos hermanos grandecitos,1
+MISC,Miserable y pobre te quisiera,1
+MISC,Miserable…,1
+MISC,Mojada del agua,1
+MISC,Molesto por el sol,1
+MISC,Muchos años antes el Sistema,1
+MISC,Muchos años después,1
+MISC,Muerte. O la incapacidad,1
+MISC,Mujeres con niños y hombres con mujeres. Claridad y calor de los fogarones,1
+MISC,Mujeres y hombres,1
+MISC,Mundo de nube evaporándose: orquídeas blancas,1
+MISC,Musús. Aire,1
+MISC,Muévanse los émbolos,1
+MISC,Mártires,1
+MISC,Más allá no,1
+MISC,Más alto que sus pájaros,1
+MISC,Más duro la somató,1
+MISC,Más gaviotas,1
+MISC,Más honda,1
+MISC,Más recio!,1
+MISC,Más tarde,1
+MISC,Más tarde viene el desahije,1
+MISC,Mía!,1
+MISC,Nada cierto ni positivo,1
+MISC,Nada resultaba tan absurdo,1
+MISC,"Nada, mamá",1
+MISC,Nadie recordaba,1
+MISC,Nadie vino,1
+MISC,Nalgapronta,1
+MISC,Natividad muriera,1
+MISC,Natividad? ¿Qué era la multitud?,1
+MISC,Navegaban,1
+MISC,Ni al patrón ni al mediero,1
+MISC,Ni alambrados,1
+MISC,Ni el primer automóvil que,1
+MISC,Ni el puente de la lamentación,1
+MISC,Ni ellos de ellas ni ellas de ellos,1
+MISC,Ni la Angélica al Primo,1
+MISC,Ni le gusta. Él,1
+MISC,Ni qué decir de la casa grande,1
+MISC,Ni siquiera,1
+MISC,Ni siquiera a ella,1
+MISC,Ni siquiera esta muerte de este día,1
+MISC,Ni siquiera necesitó,1
+MISC,Ni tú me has respondido a lo del puerco,1
+MISC,Ni un alma por la calle,1
+MISC,"Ni una siembra, ni un surco",1
+MISC,Ningún automóvil corría por la avenida,1
+MISC,"Niña buena, para la Niña nadadora",1
+MISC,Niña de un sillón,1
+MISC,Niña... Jardincillo,1
+MISC,No,1
+MISC,No ... yo ...,1
+MISC,No abrió los ojos,1
+MISC,No admitirían dobleces,1
+MISC,No amanecería jamás.,1
+MISC,No apartaba sus ojos del lugar,1
+MISC,No asustabas a la Niña,1
+MISC,No bien muera Montenegro,1
+MISC,No bien se habían enfriado los cuerpos de los Aurelianos,1
+MISC,No camino!,1
+MISC,No cesaban de echar piedras atadas con alambres a unos troncos gruesos,1
+MISC,No comprendió siquiera que le dedicaba mi admiración,1
+MISC,No corría ninguna fragancia,1
+MISC,No corría un soplo de aire,1
+MISC,No corría un soplo de aire entre las masas de verde,1
+MISC,No creo,1
+MISC,No dejaba lugar a duda,1
+MISC,"No digas: «Sí, padre",1
+MISC,No dormí la siesta,1
+MISC,No el apetito,1
+MISC,No era delito,1
+MISC,No era flecha,1
+MISC,No era mala idea,1
+MISC,No era menos fuerte la reacción levantada por los parciales de Jacob,1
+MISC,No era remordimiento,1
+MISC,No era ya el invierno,1
+MISC,No eran esos sus nombres,1
+MISC,No eran mejores que él,1
+MISC,No es cierto. —Este mundo,1
+MISC,No es suficiente motivo,1
+MISC,No existía el color,1
+MISC,"No hables así, hijita… Recordó",1
+MISC,No habrá lienzos,1
+MISC,No había hecho más que suspirar,1
+MISC,No había mejor base que ésta para la mutua confianza. Jara,1
+MISC,No había ni siquiera tiempo de sentirlo,1
+MISC,No había reparado en el durante toda la mañana,1
+MISC,No habían cambiado los dientes,1
+MISC,No hace un movimiento,1
+MISC,No hacía falta saber,1
+MISC,No han traído ocote porque el ocote,1
+MISC,No hay bueno ni buenas,1
+MISC,No hay como un hombre montado. ¿Quién dijo algo contra eso?,1
+MISC,No hay más espectadores que nosotros,1
+MISC,No hay que hacerse mala sangre,1
+MISC,"No hay, pues",1
+MISC,No irían jamás a ningún sitio,1
+MISC,No las ven pero ellos les dan el sustento. ¿Quién,1
+MISC,No le da vergüenza,1
+MISC,No le dije,1
+MISC,No le interesa casarse,1
+MISC,No le pido ni le pediré otra cosa,1
+MISC,No le queda más remedio que irse de Comitán,1
+MISC,"No lejos, el río",1
+MISC,No lo favorezcan. Traigan,1
+MISC,No lo haré,1
+MISC,No lo negó,1
+MISC,No lo pensó más de un minuto,1
+MISC,No lograron que comiera en varios días,1
+MISC,No los tengas,1
+MISC,No me marié,1
+MISC,No me moví,1
+MISC,No me puedo escapar,1
+MISC,No menos necesario retirarlos de las madres,1
+MISC,No muy de prisa,1
+MISC,No muy lejos,1
+MISC,No más que la casa,1
+MISC,No nacen flores,1
+MISC,No necesitó más.,1
+MISC,"No obstante, cuando aparecieron en la ranchería",1
+MISC,"No obstante, esta versión",1
+MISC,"No obstante, yo te voy a vigilar",1
+MISC,No parecían soldados,1
+MISC,No podía olvidar el orgullo del viejo al irme,1
+MISC,No podía ser tan lejos,1
+MISC,No podía tampoco dejar de pensar,1
+MISC,No por el parque y las flores,1
+MISC,No pudo arrodillarse,1
+MISC,No puede agasajar al pueblo menos,1
+MISC,No puedo negar que uno de mis principios,1
+MISC,No que Rómulo,1
+MISC,No recuerdo la historia de cómo vino,1
+MISC,No se apaga lo que ya está prendido,1
+MISC,"No se apaga lo que ya está prendido. Cañas, centellas",1
+MISC,No se borran,1
+MISC,No se le escapaba el poco afecto y los muchos agravios que le volvían el rostro de los vecinos,1
+MISC,No se necesita saber mucha aresmética,1
+MISC,No se ocupó en atender la tropa que mandaba ni se ocupó de él mismo,1
+MISC,No se permitía encender fuego,1
+MISC,No se puede seguir oprimiendo a un pueblo indefinidamente,1
+MISC,No se separó de nosotros,1
+MISC,No se veía aún la casa,1
+MISC,No siempre con limpieza,1
+MISC,No supe más de ellos,1
+MISC,No sé,1
+MISC,No sé cuántas veces ni cómo iré,1
+MISC,No sé ni cómo Dios me,1
+MISC,No sé si la causa,1
+MISC,No te exijo,1
+MISC,No te quiere,1
+MISC,No te veo,1
+MISC,No tendió una sola vez su mano de niña,1
+MISC,No tenía cara de ser un delincuente,1
+MISC,No tenía ganas de comer,1
+MISC,No tenía para qué,1
+MISC,No tenía pelos en la lengua,1
+MISC,No tenía pudor en confesar que,1
+MISC,No teníamos tiempo de andarlas revisando,1
+MISC,No tiene la culpa el mula,1
+MISC,No tiene remedio,1
+MISC,No vaya a ser que quememos a inocentes,1
+MISC,No veía nada,1
+MISC,No volvió a nacer allí un palo grande de los que hubo.,1
+MISC,No volvió a verlo,1
+MISC,No vuelve a acordarse de lo que pasó,1
+MISC,No!…,1
+MISC,"No, ni lo quiera Dios",1
+MISC,"No, no cambiaría nunca",1
+MISC,"No, no era posible calcular la hondura del silencio",1
+MISC,"No, no era que tuviese que levantarse temprano para vender el pescado",1
+MISC,"No, no importaba en vida",1
+MISC,"No, yo",1
+MISC,No. ¡Qué changos,1
+MISC,No: sin opciones difíciles,1
+MISC,Norma,1
+MISC,Nos acercamos a la Compañía,1
+MISC,Nos aguarda idéntica suerte,1
+MISC,Nos empolva de pies a cabeza,1
+MISC,"Nos fuimos corriendo entre los montones de tosca y pedregullo, yo detrás con mi maletín",1
+MISC,Nos ha anunciado que ésta,1
+MISC,Nos olvidamos de Gaspar Mora,1
+MISC,Nos queda el hijo,1
+MISC,Nos reconocemos en ella,1
+MISC,Nos sentamos a comer en la primera grada de una construcción pesada y maciza en cuyo frente anuncia un rótulo: “Perpetuidad de la familia Argüello”,1
+MISC,Nos vieron los zapatistas caminando,1
+MISC,Note,1
+MISC,Noé,1
+MISC,Nuestra Niña,1
+MISC,Nuestras dos sombras,1
+MISC,Nuestras gentes,1
+MISC,Nuestro?... ¡Qué falacia!,1
+MISC,Nuestro?... ¡Qué falacia!... Más,1
+MISC,Nuevos,1
+MISC,Nunca el cielo,1
+MISC,Nunca he usado la raya,1
+MISC,O quién sabe si lejos,1
+MISC,Obra la,1
+MISC,Ocultan su origen,1
+MISC,Oculto entre los matorrales,1
+MISC,Ojo de Pescado,1
+MISC,Ojos de animales del monte tenían el Curandero y el Correo,1
+MISC,Olerá a plátano,1
+MISC,Olvido y nostalgia,1
+MISC,Olía a matas,1
+MISC,Oro vivo,1
+MISC,Otoño,1
+MISC,Otra cosa,1
+MISC,Otra sorpresa,1
+MISC,Otra vez abrió la ventana,1
+MISC,Otra vez el hambre,1
+MISC,Otras buenas novedades,1
+MISC,Otras imágenes de santos,1
+MISC,Otras le hacían encargos,1
+MISC,Otro sin su memoria,1
+MISC,Otros iguales a él,1
+MISC,Oye,1
+MISC,PRECIPITACIÓN,1
+MISC,PRIMERA,1
+MISC,Padre Director,1
+MISC,Palabra,1
+MISC,Palabra con esperanza,1
+MISC,Paqui,1
+MISC,Para castigo de Dios,1
+MISC,Para defenderme necesito,1
+MISC,Para eso,1
+MISC,Para eso le suministró un poquito de «verdegrambre,1
+MISC,Para las fiestas del Centenario,1
+MISC,Para los años,1
+MISC,Para que reconozcan su lugar,1
+MISC,Para ser mi dueño,1
+MISC,Parecían eternos,1
+MISC,Parva domus,1
+MISC,Pasa la mano por el sudor,1
+MISC,Pasaste,1
+MISC,Paseíto inocente,1
+MISC,Pasmada de terror,1
+MISC,Pedir perdón. Conmover,1
+MISC,Pedro,1
+MISC,Penetrar en el alma de sus feligreses,1
+MISC,Pequeñas iglesias,1
+MISC,Perder,1
+MISC,Perdóneme! Y comprenda mis intenciones,1
+MISC,Permanecía yo agarrotado,1
+MISC,Pero a mí no me vas,1
+MISC,Pero al fin,1
+MISC,Pero cuida de no despertar,1
+MISC,Pero el niño,1
+MISC,Pero la hosquedad,1
+MISC,Pero la libertad,1
+MISC,Pero nosotros,1
+MISC,Pero que…,1
+MISC,Pero qué me iba a levantar normalmente,1
+MISC,Pero yo todavía creo,1
+MISC,Pienso,1
+MISC,Pierrot del otro,1
+MISC,Pies,1
+MISC,Pistólo,1
+MISC,Plan es grande para resollar,1
+MISC,Pobres de nosotras,1
+MISC,Pobres hombres,1
+MISC,Poco después me enteré,1
+MISC,Pocos pasos,1
+MISC,Poder,1
+MISC,Poderes Invisibles,1
+MISC,Pontífice,1
+MISC,Por,1
+MISC,Por allí pudo efectuarse el paso,1
+MISC,Por aquel tiempo no todos los chiquilines,1
+MISC,Por ausencia de mi padre,1
+MISC,Por culpa de la mujer,1
+MISC,Por deferencia a la familia únicamente,1
+MISC,Por desgracia en,1
+MISC,Por ejemplo,1
+MISC,Por el aire de lamentación,1
+MISC,Por el aire fresco de la mañana corrió la voz: «Anoche,1
+MISC,Por el aspecto de los parroquianos,1
+MISC,Por el camino,1
+MISC,Por el paisaje desolado,1
+MISC,Por encima de ella,1
+MISC,Por encima de su cabeza,1
+MISC,Por encima los que les vuelan cerca,1
+MISC,Por entre la gente arracimada en las ventanillas,1
+MISC,Por eso digo que cinco pesos,1
+MISC,Por eso digo yo que las cosas,1
+MISC,Por eso eran ellos los únicos,1
+MISC,Por eso es que ustedes me encontraron muerto. —Mejor,1
+MISC,Por eso la Duquesa,1
+MISC,Por eso no lo buscan allí,1
+MISC,Por eso no perdía ocasión de encerrarse en el baño,1
+MISC,Por eso no quiero saber nada de los Palancares,1
+MISC,Por eso no servían de nada ni el Trisagio,1
+MISC,Por eso sepultan al difunto,1
+MISC,Por eso son sagradas,1
+MISC,Por eso todos ellos,1
+MISC,Por eso él ahora,1
+MISC,Por eso él lo perseguía y destruía,1
+MISC,Por fin,1
+MISC,Por fin en casa,1
+MISC,Por fin la puerta,1
+MISC,Por fortuna los indios,1
+MISC,Por la cataplasma caliente del cuerpo,1
+MISC,Por la justicia,1
+MISC,Por la noche,1
+MISC,Por las hojas,1
+MISC,Por lo mejor que venga,1
+MISC,Por lo menos me lo avisó,1
+MISC,Por nosotros,1
+MISC,Por otra parte,1
+MISC,Por otro lado,1
+MISC,Por poco la carcajada le quita el resuello,1
+MISC,Por sujeción a la ley,1
+MISC,Por todas partes la sigue,1
+MISC,Por un lado,1
+MISC,Por una escalera,1
+MISC,Por una graciosa abertura,1
+MISC,Porque,1
+MISC,Porque aquello fue realmente como si reventara un volcán bajo los pies de la gente,1
+MISC,Porque el hombre,1
+MISC,Porque la mañana,1
+MISC,Porque las crecientes,1
+MISC,Porque los enterraron tan cerca,1
+MISC,Porque los jóvenes,1
+MISC,Poseído,1
+MISC,Prefecto,1
+MISC,Prendido a los parantes,1
+MISC,Prendió la lumbre,1
+MISC,Presidente de la Paz,1
+MISC,Presiente un lejano golpe de esperanza,1
+MISC,Principio,1
+MISC,Profetas… levate… profetizad,1
+MISC,Pronunció la palabra,1
+MISC,Prueba de muchos años,1
+MISC,Pueblo mío,1
+MISC,Pueblo ufano de la semejanza,1
+MISC,Pues ahora me cumple,1
+MISC,Pues en las finidas,1
+MISC,Pues sí,1
+MISC,Pues… creo,1
+MISC,Pájaros,1
+MISC,Pájaros sobre la soledad de México! Eran pájaros,1
+MISC,Pájaros y peces,1
+MISC,Que doy la vuelta,1
+MISC,Que el mundo,1
+MISC,Que la paz,1
+MISC,Que ni siquiera de lejos la vería,1
+MISC,Que nos perdones…,1
+MISC,Que si son iguales a los ladinos,1
+MISC,Que te busca y te,1
+MISC,Que te dignes oírnos,1
+MISC,Que uno forzosamente,1
+MISC,Queda el viento,1
+MISC,Queda la comba de los cielos,1
+MISC,Quiero entrar a la casa grande,1
+MISC,Quiero hablar contigo y darte algunos consejos,1
+MISC,Quién grita así? El alma está negra,1
+MISC,Quién sabe por qué,1
+MISC,Quién sabe por qué son los temblores,1
+MISC,Racimos de cirios,1
+MISC,Ramón ... No,1
+MISC,Raíces,1
+MISC,Rebeca,1
+MISC,Recogí la bestezuela,1
+MISC,Reconozco lo triste,1
+MISC,Recordarás,1
+MISC,Recordé,1
+MISC,Recuerda,1
+MISC,Regina ... te recordé ... ¿viste? .. ve bien,1
+MISC,Regina ... tus manos sobre mi cuello y ... el olvido de tus encuentros... el olvido,1
+MISC,Regina ... ¿me oyen? ... amé a Regina,1
+MISC,Reglamento,1
+MISC,Regresamos juntos al patio empedrado,1
+MISC,Regresarán,1
+MISC,Repentinamente la muralla,1
+MISC,Respira,1
+MISC,Respóndeme,1
+MISC,Retrocede,1
+MISC,Revolcábase el río,1
+MISC,Revolución triunfante,1
+MISC,Revuelo en la casa,1
+MISC,Rieguitos de llanto,1
+MISC,Rindiendo cuentas al Dios terrible,1
+MISC,Rodeado de una aureola ahora,1
+MISC,Sabe?,1
+MISC,Sabes que el Gobierno,1
+MISC,Sabes? —me dijo—,1
+MISC,Sacayón al tropezar la bestia,1
+MISC,Sacó,1
+MISC,Saldrán al sol,1
+MISC,Saltó ella como si le hubieran dado un latigazo,1
+MISC,Salve,1
+MISC,Sanctus Deus,1
+MISC,Sangre Preciosa del Ojo de la Providencia,1
+MISC,Se detuvo mareada,1
+MISC,Se diría,1
+MISC,Se entreveían los cuerpos apilados,1
+MISC,Se extravió por desfiladeros de niebla,1
+MISC,Se la encontraba en un jardín,1
+MISC,Se levantó y echó a andar de nuevo,1
+MISC,Se me,1
+MISC,Se me achaca haberme quedado,1
+MISC,Se me hacía imposible,1
+MISC,Se mira su extensión,1
+MISC,Se muy bien que tanto,1
+MISC,Se oyó de pronto un tiroteo,1
+MISC,Se quitan las malas hierbas,1
+MISC,Se sorprendía entonces,1
+MISC,Se visten de luto,1
+MISC,Sea esto,1
+MISC,Seguro que yo nací para eso,1
+MISC,Seis meses después del enterramiento de la gallina,1
+MISC,Sembrado para comer,1
+MISC,Sembramos,1
+MISC,Sentía,1
+MISC,Sentía la vaga caricia del perfume,1
+MISC,Ser Supremo. Hace,1
+MISC,Seremos,1
+MISC,Serían las siete de la noche,1
+MISC,Señor de Esquipula,1
+MISC,Señor de los Trabajos,1
+MISC,Señor!… Todas,1
+MISC,Siembras,1
+MISC,Siempre sale,1
+MISC,Sigamos,1
+MISC,Silbaban canciones,1
+MISC,Simulacros de pensamientos,1
+MISC,Sin decir palabra,1
+MISC,Sin hablar,1
+MISC,Sin hacerle la lucha,1
+MISC,Sin ponerse de acuerdo,1
+MISC,"Sin sacerdotes, ni médicos",1
+MISC,Sino,1
+MISC,Sintió los pasos,1
+MISC,Sobre estos valles,1
+MISC,Sobre los campos del valle de Comala,1
+MISC,Sobre los muebles,1
+MISC,Soltó la rama,1
+MISC,Sombra del Señor San Pedro,1
+MISC,Sombras solitarias,1
+MISC,Son caminos,1
+MISC,Son hombres,1
+MISC,Son poderosos.,1
+MISC,Son pueblos olvidados,1
+MISC,Son ya “pasadas autoridades,1
+MISC,Sordo,1
+MISC,Su Ilustrísima,1
+MISC,Su casa era más pobre que la de Angélica,1
+MISC,Su cárcel es frágil,1
+MISC,Su hija oyó el silbido del tren,1
+MISC,Su mirada interrogante,1
+MISC,Su resuello de dragón multicéfalo,1
+MISC,Suave,1
+MISC,Suelta más hilo”,1
+MISC,Sus buenos modales,1
+MISC,Sus ocho hijos,1
+MISC,Sus ojos iban del mar,1
+MISC,Sus ojos opacos de rabiosa impotencia,1
+MISC,Sus ojos pequeños,1
+MISC,Sus sueños,1
+MISC,Sus zapatos estaban empapados de rocío y la humedad le dolía en los huesos,1
+MISC,Sábado solemne,1
+MISC,"Sí, aquel último día tú y él",1
+MISC,"Sí, espero",1
+MISC,"Sí, estaría ahí el nudo y ella acabando de deshacerlo",1
+MISC,"Sí, le contestó él",1
+MISC,"Sí, se daba cuenta de que había en todo ello una sustitución",1
+MISC,"Sí, sí me halagan",1
+MISC,"Sí, un sol terrible",1
+MISC,Sí. Tú no sabrás,1
+MISC,Sígueme,1
+MISC,Sí… —,1
+MISC,Sólo Dios,1
+MISC,Sólo ahora,1
+MISC,Sólo al alejarse el caballo de Loreto,1
+MISC,Sólo cuando tomaban el café,1
+MISC,Sólo dos paredones en ángulo,1
+MISC,Sólo el destrozado vagón,1
+MISC,Sólo el resplandor blanco,1
+MISC,Sólo en el Defe,1
+MISC,Sólo entonces,1
+MISC,Sólo la camisa de trapo viejo,1
+MISC,Sólo la mujer de él,1
+MISC,Sólo otro poquito que me falta,1
+MISC,Sólo por ustedes estoy,1
+MISC,Sólo porque de repente,1
+MISC,Sólo pude pescar en el agua vecina,1
+MISC,Sólo te alcanza algo como un olor áspero,1
+MISC,Sólo uno entreveo,1
+MISC,Sólo veía las llamas,1
+MISC,Sólo viendo podía creerse,1
+MISC,Tal certidumbre resultaba alentadora en el caso de Ulloa,1
+MISC,Tal vez Concepción,1
+MISC,Tal vez el mismo vagón del que arrojaron años atrás al Doctor,1
+MISC,Tal vez eso a pesar de todo los salvaba por ahora,1
+MISC,Tal vez me odie por el mal trato que le di,1
+MISC,Tal vez ni siquiera subiría la escalera,1
+MISC,Tal vez por eso muchos de los que estaban con nosotros al principio,1
+MISC,Tal vez sea medianoche,1
+MISC,Tal vez serían las dos de la madrugada,1
+MISC,Tal vez sus constantes bromas no eran más que un modo de expresar su nerviosidad,1
+MISC,Tan fuerte,1
+MISC,Tan sólo unos manojos de hongos pálidos,1
+MISC,Tatacuatzín yo,1
+MISC,Te das,1
+MISC,Te erguirás,1
+MISC,Te has puesto a trabajar en terreno ajeno. ¿De dónde vas a conseguir para pagarme?,1
+MISC,Te lo habrá dicho él mismo: que no tengamos pendiente,1
+MISC,Te los arrancó gente de mi gente,1
+MISC,Te parecerá más hermoso ver a la yegua,1
+MISC,Te podés quedar duro,1
+MISC,Te pregunté la gracia,1
+MISC,Te serviré de rodillas,1
+MISC,Te veré,1
+MISC,Tendiendo la mirada en torno suyo,1
+MISC,Tendré el negro de los ojos,1
+MISC,Tengo,1
+MISC,Tentaciones inútiles!,1
+MISC,Tentación fascinadora,1
+MISC,Terminada,1
+MISC,Tienden sus yerbas,1
+MISC,Tocando hoy los cabellos de su madre,1
+MISC,Toda la historia de la dama,1
+MISC,Toda la ropa,1
+MISC,Toda la tarde había estado lloviendo y...,1
+MISC,Toda la vida me he peinado,1
+MISC,Toda mi vida,1
+MISC,Todas eran ella misma repetida,1
+MISC,Todas las aguas no son más que una: ésta,1
+MISC,Todas las cosas que callé en mi vida le quise decir el alma,1
+MISC,Todas las noches,1
+MISC,Todas las tardes,1
+MISC,Todavía cuando la desgracia del muchacho,1
+MISC,Todavía el sol alto,1
+MISC,Todavía niña,1
+MISC,Todavía no acababan de pintarse los colores sobre las cosas,1
+MISC,Todo aquello no había muerto nunca y el templo,1
+MISC,Todo el aire debía estar henchido de esa voz delgada,1
+MISC,Todo el día,1
+MISC,Todo era llano,1
+MISC,Todo es querer,1
+MISC,"Todo igual, como si el tiempo",1
+MISC,Todo lo contrario de su escuela de armas,1
+MISC,Todo lo que es nutrimiento y amor peligra,1
+MISC,Todo lo vendí… Madalenita,1
+MISC,Todo pájaro callado,1
+MISC,Todo. Hasta viejos agravios y recuerdos,1
+MISC,Todos,1
+MISC,Todos esos hermanos Palancares,1
+MISC,Todos lo usan,1
+MISC,Todos los días,1
+MISC,"Todos padecemos, hermanos",1
+MISC,Todos tenemos que defenderlas. —Los bolís dicen que los dueños,1
+MISC,"Todos, menos ese fusil",1
+MISC,Topos,1
+MISC,Total,1
+MISC,Traerás los desiertos rojos,1
+MISC,Tragarse,1
+MISC,Traigo,1
+MISC,Trastornado,1
+MISC,Trata,1
+MISC,Trató de ver si los labios de ella,1
+MISC,Trepado,1
+MISC,Tres Junkers,1
+MISC,Tres chiquillos caminaban por la playa con sus cubetas,1
+MISC,Tres muchachos vestidos con ropas humildes,1
+MISC,Trisagio,1
+MISC,Tristes pies,1
+MISC,Triunfó de la muerte,1
+MISC,Tu habilidad está en huir,1
+MISC,Tu sangre acaso,1
+MISC,Tus espuelas rayarán el vientre del otero,1
+MISC,Tólahijaeyeyé,1
+MISC,Tú bien sabes,1
+MISC,Tú le dirás,1
+MISC,Tú lo sabes,1
+MISC,Tú me conoces en retrato,1
+MISC,Tú sabrás,1
+MISC,Tú sí,1
+MISC,Tú tomarás el sombrero de anchas alas,1
+MISC,Tú vela,1
+MISC,Tú ves,1
+MISC,Un alazán muy noble,1
+MISC,Un caballo pasó al galope,1
+MISC,Un canto de chicharras,1
+MISC,Un cura que extrae el corazón del pecho,1
+MISC,Un destino extraño,1
+MISC,Un día llamaron la atención,1
+MISC,Un día que no conozco nos veremos de nuevo,1
+MISC,"Un día, un tren",1
+MISC,Un ejército de veterinarios cuidaba mitológicos carneros,1
+MISC,Un ensalmo como el que echó al Llano,1
+MISC,Un escalofrío sacudió el cuerpo de la ilol,1
+MISC,Un espesor de alas abyectas susurró sobre los techos del pueblo,1
+MISC,Un fluido de meteoros ocultos,1
+MISC,Un gran enemigo,1
+MISC,Un gran mal,1
+MISC,Un grupo de principales,1
+MISC,Un hombre así de solo. ¿A,1
+MISC,Un hombre que le,1
+MISC,Un instante después estaba en la cocina,1
+MISC,Un jueves de enero,1
+MISC,Un mar de toses y crujidos,1
+MISC,Un miasma irisado clareaba,1
+MISC,Un muñeco de milpas con ojos de vidrio,1
+MISC,Un olor denso y sofocado vino de adentro,1
+MISC,Un pasadizo largo,1
+MISC,Un paso aquí y otro allá,1
+MISC,Un perro,1
+MISC,Un poco más a lo lejos,1
+MISC,Un polvo de mundos de.soles gigantes,1
+MISC,Un pueblo que huele a miel derramada…,1
+MISC,Un pulmón lleno,1
+MISC,Un puntito oscuro en la lámina del mar,1
+MISC,Un ramo de ayak’zapatilla,1
+MISC,Un rebuzno llega de lejos,1
+MISC,Un reír de nube entre las pinadas,1
+MISC,Un sacudón de cabeza,1
+MISC,Un sendero que en poco,1
+MISC,Un sentimiento obscuro,1
+MISC,Un sepulturero extraño los conducía por el mundo seguido de sorda multitud,1
+MISC,Un sol irremediable,1
+MISC,Un solo cartucho para la pistola,1
+MISC,Un temblor suave le sacudía debajo de la piel,1
+MISC,Un tonel con letras pintadas de negro,1
+MISC,Un trueno cercano,1
+MISC,Un velero,1
+MISC,Un velo de tal con lentejuelas,1
+MISC,Un verdadero golpe de azar,1
+MISC,Un viejo gustaba de exclamar,1
+MISC,Un vívido fogonazo de fotografía,1
+MISC,Una cineraria de un azul oscuro,1
+MISC,Una corriente la empuja,1
+MISC,Una cortina de nubes oscuras,1
+MISC,Una de esas mujeres,1
+MISC,Una de las maderas,1
+MISC,Una de sus últimas predicciones,1
+MISC,Una estrella última surcó el espacio,1
+MISC,Una fiebre helada le,1
+MISC,Una hembra espectacular,1
+MISC,Una imperceptible sonrisa,1
+MISC,Una llovizna de flores blancas,1
+MISC,Una lluvia menuda,1
+MISC,Una lámpara de kerosene nos alumbraba,1
+MISC,Una mañana amaneció sin fiebre,1
+MISC,Una mañana vio que las hormigas coloradas,1
+MISC,Una multitud de enchaquetados,1
+MISC,Una noche,1
+MISC,Una noche cantó,1
+MISC,Una nube negra,1
+MISC,Una oscura visión,1
+MISC,Una palabra oída hace mucho,1
+MISC,Una pequeña embarcación,1
+MISC,Una pesadez casi tangible,1
+MISC,Una piedra más bien pache,1
+MISC,Una por una reventaban en los oídos del padre de Machojón,1
+MISC,Una primavera todavía oculta bajo,1
+MISC,Una que diga así: ¿Recuerdas,1
+MISC,Una que otra palabra,1
+MISC,Una señora de las de allí de la costa me recetó agua de limón,1
+MISC,Una sola vez era suficiente,1
+MISC,Una sombra gris,1
+MISC,Una tarde,1
+MISC,Una tarde de setiembre,1
+MISC,Una tarde se fue en un tren militar,1
+MISC,"Una tarde, la avenida",1
+MISC,Una tregua de sol para la roja,1
+MISC,Una vaga emoción,1
+MISC,Una vez dije a ese hombre,1
+MISC,Una voz extraña pegada a las rendijas de la persiana,1
+MISC,Una voz grita desde la casa: —¿,1
+MISC,Uno levantó la víbora muerta en un palo,1
+MISC,Uno no es de ninguna parte mientras,1
+MISC,Uno no tiene nada que ver ni,1
+MISC,Uperto,1
+MISC,Uy,1
+MISC,Va para cuatro meses,1
+MISC,Vea,1
+MISC,Vean,1
+MISC,Vegetaban,1
+MISC,Veinte años o seis días,1
+MISC,Veinte hombres escogidos,1
+MISC,Ven ahora,1
+MISC,Ven el peligro,1
+MISC,Venados,1
+MISC,Vengo prisionera,1
+MISC,Vente para acá,1
+MISC,Verás,1
+MISC,Verónica,1
+MISC,Vi los hijos,1
+MISC,Viejo Testamento,1
+MISC,Viernes Santo,1
+MISC,Viva el sargento Crisanto Villalba! —gritó,1
+MISC,Viéramos,1
+MISC,Voces corridas de «apaguen el fuego,1
+MISC,Volvían de las grutas luminosas,1
+MISC,Vos matarías al Venado de las Siete-rozas,1
+MISC,Y Jesusito,1
+MISC,Y a deshoras de la noche,1
+MISC,Y al despertar yo oí,1
+MISC,Y alguien,1
+MISC,Y allí estaba vivo,1
+MISC,Y arriba,1
+MISC,Y aun cuando fue un muchacho insolente,1
+MISC,"Y comiendo, durmiendo",1
+MISC,Y cuando me he sentado,1
+MISC,Y de ahí el salto,1
+MISC,Y de tanta tristeza,1
+MISC,Y dijo: —¡Sola quiero estar!,1
+MISC,Y dolor,1
+MISC,Y dónde Dios? Que,1
+MISC,Y el cielo,1
+MISC,Y el día tercero dijo,1
+MISC,Y el montículo,1
+MISC,Y el muerto,1
+MISC,Y el mundo desgarrado,1
+MISC,Y ellos,1
+MISC,Y en el apretón de manos,1
+MISC,Y en la vaharada de aire caliente,1
+MISC,Y era la miel espesa y blanca de la guanábana,1
+MISC,Y era verdad,1
+MISC,Y ese triángulo detiene la tempestad,1
+MISC,Y esto es lo bonito,1
+MISC,Y hay otro más,1
+MISC,Y la gente,1
+MISC,Y la noche,1
+MISC,Y la voz no sonó,1
+MISC,Y las hormigas,1
+MISC,Y las nubes,1
+MISC,Y le pagué a mi compadre,1
+MISC,Y los gorriones reían,1
+MISC,Y los hermanos,1
+MISC,Y los hombres,1
+MISC,Y los segundos dientes caminaron conmigo,1
+MISC,Y luego acá,1
+MISC,Y luego aquel espíritu,1
+MISC,Y me pareció ver,1
+MISC,Y me pregunto,1
+MISC,Y no es poco,1
+MISC,Y no habrá engaño,1
+MISC,Y no tira,1
+MISC,"Y oyó, con los hoyos de sus orejas oyó",1
+MISC,Y para el criterio,1
+MISC,Y para el trapiche,1
+MISC,Y para que los animales no pudieran aproximarse y,1
+MISC,Y por el techo,1
+MISC,Y sabe Dios,1
+MISC,Y si el gusano,1
+MISC,Y siempre me llevaba junto a él,1
+MISC,Y siempre suspiró por volver al Llano,1
+MISC,"Y súplicas, lágrimas, tristeza",1
+MISC,Y tener a las mujeres,1
+MISC,Y vos ¿,1
+MISC,Y yo,1
+MISC,Y yo me quedé sin nada,1
+MISC,Y yo te digo,1
+MISC,Y éstos,1
+MISC,Ya abre su boca rota,1
+MISC,Ya apestaba el pobrecito,1
+MISC,Ya comunicó a mi madre,1
+MISC,Ya de allí no faltó quien empezara a extender la palabra aquélla y él,1
+MISC,Ya distinguía bien las copas de los árboles,1
+MISC,"Ya ella no vendría, inútilmente",1
+MISC,Ya en el convento,1
+MISC,Ya en semejantes discursos,1
+MISC,Ya era muy tarde,1
+MISC,Ya era tiempo,1
+MISC,Ya estamos a mediados de marzo y apenas la semana,1
+MISC,Ya estás lista,1
+MISC,Ya había visto rebrillar más de una mirada sangrienta,1
+MISC,Ya habían aprendido cuál es la fruta que se come,1
+MISC,Ya habían desfilado junto a la cuna de la Princesa las buenas Hadas,1
+MISC,Ya habían hecho el mar,1
+MISC,Ya habían hecho el viento para que fuera como el guardián de cada cosa,1
+MISC,Ya hace unos meses que estamos viviendo en este rancho,1
+MISC,Ya la gaviota escapó,1
+MISC,Ya la playa,1
+MISC,"Ya lo veía caer y a Cecilia,",1
+MISC,Ya me voy…,1
+MISC,Ya ni quise enterarme de la nueva,1
+MISC,Ya ni siquiera caminaba,1
+MISC,Ya no digamos otros que no tenían religión,1
+MISC,Ya no era tanto el gusto,1
+MISC,Ya no había grados para el dolor; caminar,1
+MISC,Ya no hubo necesidad de ir a enancas,1
+MISC,Ya no le encuentro gracia a invitarme por las noches a los ranchos donde los padres se emborrachan y las hijas miran de reojo,1
+MISC,Ya no los soltaba,1
+MISC,Ya no nos conocemos,1
+MISC,Ya no quedaba nadie en el pago,1
+MISC,Ya no sabe si fue ocurrencia propia o alguien se la sopló a la oreja,1
+MISC,Ya no tenía por qué soportar ese cuerpo pesado,1
+MISC,Ya nos cansamos,1
+MISC,Ya para el día de San Antonio,1
+MISC,Ya respiraba y su latir,1
+MISC,Ya sabes,1
+MISC,Ya te mostraré los catálogos,1
+MISC,Ya ves,1
+MISC,Yaca,1
+MISC,Yaguareté-í,1
+MISC,Yanacancha! ¡Han cercado Yarusyacán,1
+MISC,Yanaceniza,1
+MISC,Yegua mal arrendada,1
+MISC,Yo abrí el catre,1
+MISC,Yo abrí su vereda en la selva,1
+MISC,Yo allí acostada ni abrí los ojos,1
+MISC,Yo aquí,1
+MISC,Yo comencé a tener experiencia no cuando salí por última vez del rancho aquel,1
+MISC,Yo creo que mi abuelo,1
+MISC,Yo digo que la desgracia y la mala suerte,1
+MISC,"Yo dije: «Así, mi alma",1
+MISC,Yo dormía con mi papá,1
+MISC,Yo entonces comenzaba mi lucha,1
+MISC,Yo entré en trance,1
+MISC,Yo he visto a los delincuentes suplicar en las cárceles,1
+MISC,Yo le daba la razón,1
+MISC,Yo lo levanté. Yo le puse la boca,1
+MISC,Yo luego que estoy solita me pongo a pensar: “Bendito sea Dios,1
+MISC,Yo me di,1
+MISC,Yo me lavo las manos,1
+MISC,Yo me levanté para mirar,1
+MISC,Yo me moría de sed,1
+MISC,Yo necesitaba las direcciones materiales,1
+MISC,"Yo no hacía más que seguirlo pasivamente. Su espalda, llena de cicatrices",1
+MISC,Yo no soy Sarmiento,1
+MISC,Yo no sé,1
+MISC,Yo no tengo hijos,1
+MISC,Yo pienso iniciar una lucha de sangre,1
+MISC,Yo sentía bonito,1
+MISC,Yo sobreviví,1
+MISC,Yo sé que me atraviesan la piel del antebrazo,1
+MISC,Yo tengo tres,1
+MISC,Yo tenía los ojos nublados,1
+MISC,Yo trabajo,1
+MISC,"Yo, sentado",1
+MISC,aeternam,1
+MISC,cabecean,1
+MISC,cañal,1
+MISC,chiflón,1
+MISC,copa redonda,1
+MISC,don Quijote,1
+MISC,dona eis Domine,1
+MISC,jadean,1
+MISC,layk’a…! ¡No layk’a! ¡Bendito!,1
+MISC,nombrá,1
+MISC,posol agrio,1
+MISC,profundis clamavi,1
+MISC,tontean,1
+MISC,verum tomen non mea voluntas… omnia tibi posibilia,1
+MISC,veré,1
+MISC,volvitur annus omnia te vita,1
+MISC,yo sé onde,1
+MISC,¿,1
+MISC,¿A la niña moribunda,1
+MISC,¿A ti te importa,1
+MISC,¿Cuál,1
+MISC,¿No,1
+MISC,¿No has sentido,1
+MISC,¿Para,1
+MISC,¿Perforar? ¿Como los balazos el cuero? ¿,1
+MISC,¿Por,1
+MISC,¿Por qué? Tú sobrevivirás: volverás,1
+MISC,¿Que,1
+MISC,¿Qué,1
+MISC,¿Qué es el viento,1
+MISC,¿Qué me dicen de Casado,1
+MISC,¿Qué misterio? ¿Qué pueblo asombroso,1
+MISC,¿Vas,1
+MISC,¿Ve,1
+MISC,¿Verdad,1
+MISC,Árboles,1
+MISC,Ésa es una de las leyendas de tesoros,1
+MISC,Éste gimió de dolor por el golpe,1
+MISC,Óyeme —prorrumpe al fin la mujer,1
+MISC,Úrsulo,1
+MISC,Úrsulo a pensar,1
+MISC,Úrsulo y Cecilia,1
+MISC,–¡A mí qué me importa,1
+MISC,… Creciendo: —Gallos,1
+ORG,República,6
+ORG,Trabajar,6
+ORG,Iglesia,5
+ORG,calcularás,4
+ORG,No,3
+ORG,Santos Lugares,3
+ORG,Vuelta,3
+ORG,amiba,3
+ORG,Antes,2
+ORG,Aun,2
+ORG,Dio,2
+ORG,División Ganadera,2
+ORG,Misión,2
+ORG,Más,2
+ORG,Nunca,2
+ORG,Rosarios,2
+ORG,eh,2
+ORG,gallón,2
+ORG,A,1
+ORG,Abominación,1
+ORG,Al,1
+ORG,Atalita,1
+ORG,Atanasia,1
+ORG,BÁRBARA,1
+ORG,Caridad,1
+ORG,Caía,1
+ORG,Chocaba,1
+ORG,Cliente,1
+ORG,Cocórrale,1
+ORG,Comisario de Órdenes,1
+ORG,Comité,1
+ORG,Compañía,1
+ORG,Cuelen,1
+ORG,Defe,1
+ORG,Defensa Agrícola,1
+ORG,Después,1
+ORG,Dinero,1
+ORG,División del Norte,1
+ORG,El Cristo,1
+ORG,Fiador,1
+ORG,Foscura,1
+ORG,Iglesia. Inexplicable,1
+ORG,Inteligencia,1
+ORG,Intentan,1
+ORG,Investigar,1
+ORG,Juzgado,1
+ORG,La Benemérita Guardia Civil,1
+ORG,La verdolaga,1
+ORG,Los Gallos,1
+ORG,Mano Poderosa,1
+ORG,Me,1
+ORG,Misterios Santos,1
+ORG,Máquina de la bienaventurada,1
+ORG,Nadie,1
+ORG,Nombres Santos,1
+ORG,Padres,1
+ORG,Potencias del cielo,1
+ORG,Querían,1
+ORG,Quieta,1
+ORG,Recordó,1
+ORG,Registro Civil,1
+ORG,Ruego,1
+ORG,Santos Patriarcas y,1
+ORG,Seguido de dos hombres,1
+ORG,Seguir,1
+ORG,Superior Tribunal,1
+ORG,Tiritando,1
+ORG,Trato,1
+ORG,Urdáñez,1
+ORG,Ustedes,1
+ORG,Zagal-o Que,1
+ORG,ajigolón,1
+ORG,basquean,1
+ORG,grey,1
+PER,Bárbara,69
+PER,Dios,69
+PER,Odiseo,41
+PER,Úrsula,33
+PER,Jacob,24
+PER,Él,24
+PER,Barrios,22
+PER,Adán,21
+PER,Epifanio,21
+PER,José Arcadio,21
+PER,José Arcadio Buendía,21
+PER,Nefer,20
+PER,Teófila,20
+PER,Úrsulo,19
+PER,Catalina,18
+PER,Aureliano,17
+PER,Plácida,16
+PER,Rebeca,16
+PER,Rómulo,16
+PER,Cecilia,15
+PER,Goyo Yic,15
+PER,Ilóm,15
+PER,Pedro,15
+PER,Amaranta,14
+PER,Gaspar Ilóm,14
+PER,Lunero,14
+PER,María,14
+PER,Gabriel,13
+PER,Lorenzo,13
+PER,Aureliano Segundo,12
+PER,Diablo,12
+PER,Gaspar,12
+PER,Miguel Arcángel,12
+PER,Señor,12
+PER,Trujillos,12
+PER,Fernanda,11
+PER,Matiana,11
+PER,Calixto,10
+PER,Cristo,10
+PER,Felipe,10
+PER,Pedro Páramo,10
+PER,Usted,10
+PER,Arcadio,9
+PER,Cerco,9
+PER,Curandero,9
+PER,Gamaliel,9
+PER,Nicho,9
+PER,Nicho Aquino,9
+PER,Olegario,9
+PER,Pietro Crespi,9
+PER,Primo,9
+PER,Aureliano Buendía,8
+PER,Fortunato,8
+PER,Isabel,8
+PER,Le,8
+PER,Marta,8
+PER,Palemón,8
+PER,Quién,8
+PER,Tomás,8
+PER,Laura,7
+PER,Madre,7
+PER,Merced,7
+PER,Miguel,7
+PER,Sara,7
+PER,Satanás,7
+PER,Tocayo,7
+PER,señor Nicho,7
+PER,Artemio Cruz,6
+PER,Bernal,6
+PER,Cristóbal,6
+PER,Damián,6
+PER,Florentina,6
+PER,Gallos,6
+PER,Jacob Gallo,6
+PER,Jerónimo,6
+PER,Machojón,6
+PER,Matilde,6
+PER,Melquíades,6
+PER,Micaela,6
+PER,Nicolás,6
+PER,Rey de Oros,6
+PER,Casualidón,5
+PER,Cayetano,5
+PER,Chactajal,5
+PER,Desmerecerá,5
+PER,El Primo,5
+PER,Fernando,5
+PER,Fernando Ulloa,5
+PER,Francisco Rosas,5
+PER,Hilario,5
+PER,Iba,5
+PER,Inoficiosidades,5
+PER,Jefe de la Expedicionaria,5
+PER,Jesús,5
+PER,Julia,5
+PER,Leonardo,5
+PER,Macario,5
+PER,Maestro,5
+PER,Martín Moncada,5
+PER,Patibamba,5
+PER,Petra,5
+PER,Pis-pis,5
+PER,Pizarro,5
+PER,Quería,5
+PER,Remedios,5
+PER,San José,5
+PER,Sapukai,5
+PER,Sebastián,5
+PER,Sulpicia,5
+PER,Susana San Juan,5
+PER,caites,5
+PER,usté,5
+PER,Ése,5
+PER,Amaranta Úrsula,4
+PER,Antonia,4
+PER,Avísame,4
+PER,Chalo Godoy,4
+PER,Chonita,4
+PER,Crisanto,4
+PER,Diles,4
+PER,Epifanio Trujillo,4
+PER,Eva,4
+PER,Gastón,4
+PER,Getsemaní,4
+PER,Godoy,4
+PER,Ingrata,4
+PER,Ireneo Menchaca,4
+PER,Jazmín,4
+PER,Ludivinia,4
+PER,Maquinalmente,4
+PER,Nada,4
+PER,Oyó,4
+PER,Padre,4
+PER,Padre Reyes,4
+PER,Pedrito,4
+PER,Petra Cotes,4
+PER,Primero,4
+PER,Salvador,4
+PER,San Juan,4
+PER,San Miguel,4
+PER,San Miguel Acatan,4
+PER,Sintió,4
+PER,Tienes,4
+PER,Ventura,4
+PER,Vio,4
+PER,discernirás,4
+PER,doña Merced,4
+PER,A,3
+PER,Abel,3
+PER,Andrés,3
+PER,Antero,3
+PER,Aquello,3
+PER,Bueno,3
+PER,Casiano,3
+PER,Casiano Jara,3
+PER,Cayó,3
+PER,Caín,3
+PER,Chacón,3
+PER,Cristóbal Jara,3
+PER,DE ENERO,3
+PER,Don Casualidón,3
+PER,Don Olegario,3
+PER,Eisejuaz,3
+PER,El Gaspar Ilóm,3
+PER,El Personero,3
+PER,Ernesto,3
+PER,Espíritu Santo,3
+PER,Fraile,3
+PER,Fred,3
+PER,Fulgor,3
+PER,Gamarra,3
+PER,Gaudencio Tecún,3
+PER,Girará,3
+PER,Gonzalo,3
+PER,Hermano,3
+PER,Hilarión,3
+PER,Hombres,3
+PER,Huarautambo,3
+PER,Iban,3
+PER,Ignacio,3
+PER,Jesucristo,3
+PER,Juan,3
+PER,Luzbel,3
+PER,López,3
+PER,Macho,3
+PER,Madre Matiana,3
+PER,Malintzin,3
+PER,Marcela,3
+PER,María Rosa,3
+PER,Meme,3
+PER,Natí,3
+PER,Nuestro Señor,3
+PER,Nunca,3
+PER,Patricia Brown,3
+PER,Pedro González Winiktón,3
+PER,Pilar Ternera,3
+PER,Piojosa Grande,3
+PER,Pisigüilito,3
+PER,Revolorio,3
+PER,Romero,3
+PER,San Antonio,3
+PER,San Blas,3
+PER,Secundino,3
+PER,Soga Negra,3
+PER,Susana,3
+PER,Teódulo Garabito,3
+PER,Timoteo,3
+PER,Tuve,3
+PER,Ulloa,3
+PER,Vaca Manuela Machojón,3
+PER,el Señor,3
+PER,sudarás,3
+PER,Úrsulo. Dijo,3
+PER,Agustina,2
+PER,Airecillos,2
+PER,Alfonso,2
+PER,Alfonso Rivera,2
+PER,Alguien,2
+PER,Amalia,2
+PER,Amanda,2
+PER,Amparo Moscote,2
+PER,Angélica,2
+PER,Antonio López de Santa Anna,2
+PER,Arrodillate,2
+PER,Atanasia Menchaca,2
+PER,Aureliano Triste,2
+PER,Ave María,2
+PER,Benito Juárez,2
+PER,Benito Ramos,2
+PER,Blanco,2
+PER,Calistro,2
+PER,Carmelita,2
+PER,Casi,2
+PER,Catalina. Diles,2
+PER,Chayo,2
+PER,Claro,2
+PER,Compadre Rómulo,2
+PER,Corté,2
+PER,Cruz,2
+PER,Cuéllar,2
+PER,César,2
+PER,Damiana,2
+PER,Debe,2
+PER,Despierta,2
+PER,Después,2
+PER,Dicen,2
+PER,Dinero,2
+PER,Dionisio,2
+PER,Dios Nuestro Señor,2
+PER,Disimuladamente,2
+PER,Doctor,2
+PER,Don Joaquín,2
+PER,Dorotea,2
+PER,Doña Merced,2
+PER,Dábanle,2
+PER,El Curandero,2
+PER,El Padre,2
+PER,El señor Nicho,2
+PER,El señor Tomás,2
+PER,Elías,2
+PER,Emiliano,2
+PER,Emiliano Zapata,2
+PER,Engendra,2
+PER,Estrada,2
+PER,Felipa,2
+PER,Flaco,2
+PER,Flammarion,2
+PER,Félix Gauna,2
+PER,Gabriel Bermejo,2
+PER,Gallo,2
+PER,Gasté,2
+PER,Gaudencio,2
+PER,Gauna,2
+PER,Gerardo,2
+PER,Gerineldo Márquez,2
+PER,Goyo,2
+PER,Gran Dios Pan,2
+PER,Gregoria,2
+PER,Gregorio,2
+PER,Guillermo el Carnicero,2
+PER,Guillermo el Cumplidor,2
+PER,Haz,2
+PER,Hermosura,2
+PER,Hijo,2
+PER,Hilario Sacayón,2
+PER,Huerta,2
+PER,Jamás,2
+PER,Josafat,2
+PER,Juanito,2
+PER,Julia Estrada,2
+PER,Justo Corona,2
+PER,Juárez,2
+PER,Kiritó,2
+PER,Lleras,2
+PER,Lloverán,2
+PER,Lucas González,2
+PER,Lástima,2
+PER,Lázaro,2
+PER,Mario,2
+PER,María Regalada,2
+PER,María Tecún,2
+PER,María la Lluvia,2
+PER,Mauricio Babilonia,2
+PER,Menudo,2
+PER,Mercedes,2
+PER,Musús,2
+PER,Negar,2
+PER,Nicho Aquino acercóse,2
+PER,Nomás,2
+PER,Nuestra Señora,2
+PER,Núñez,2
+PER,Odiseo Odiseo,2
+PER,Pablo Pirir,2
+PER,Panchito Madero,2
+PER,Pancho Villa,2
+PER,Papa,2
+PER,Papá,2
+PER,Paqui,2
+PER,Pardiñas,2
+PER,Pascual Aguilera,2
+PER,Pensé,2
+PER,Pepita,2
+PER,Pescador,2
+PER,Piojosa,2
+PER,Podrán,2
+PER,Pronto,2
+PER,Puse,2
+PER,Quedó,2
+PER,Quise,2
+PER,Rafael,2
+PER,Razón,2
+PER,Rito Becerra,2
+PER,Rodolfo,2
+PER,Roque Rojas,2
+PER,Roso,2
+PER,Sabe,2
+PER,Sabines,2
+PER,Sacudón,2
+PER,San Bartolomé,2
+PER,San Juan de Ulúa,2
+PER,Santa Anna,2
+PER,Santa María,2
+PER,Santos Chacón,2
+PER,Santísima Virgen,2
+PER,Sentía,2
+PER,Silvestre Aquino,2
+PER,Sonrió,2
+PER,Sucedió,2
+PER,Sálvalos,2
+PER,TEMPORAL,2
+PER,Tardó,2
+PER,Temo,2
+PER,Teresa,2
+PER,Teódulo,2
+PER,Tito,2
+PER,Tláloc,2
+PER,Todo,2
+PER,Todos,2
+PER,Tronos,2
+PER,Trujillo,2
+PER,Usebio,2
+PER,Valentín,2
+PER,Ve,2
+PER,Visitación,2
+PER,Volteará,2
+PER,Zoraida,2
+PER,altanerías,2
+PER,andancias,2
+PER,bejucazos,2
+PER,bostezarás,2
+PER,desno,2
+PER,don Epifanio,2
+PER,don Pedro,2
+PER,don Pifas,2
+PER,don Porfirio,2
+PER,doña María,2
+PER,grey,2
+PER,haceme,2
+PER,la Cuaresma,2
+PER,muía,2
+PER,muías,2
+PER,voz huasteca,2
+PER,Ándele,2
+PER,Ángel del anta,2
+PER,Ángel del suri,2
+PER,Ángel del tigre,2
+PER,A Taní Caceré,1
+PER,Abdón Medrano,1
+PER,Abigeo,1
+PER,Abundio,1
+PER,Abundio Martínez,1
+PER,Abusivamente,1
+PER,Acababa,1
+PER,Acometido,1
+PER,Acurrucados,1
+PER,Acusaban,1
+PER,Adiós,1
+PER,Admirable,1
+PER,Adán Ponce,1
+PER,Agachándose,1
+PER,Agarraron,1
+PER,Agotada,1
+PER,Aguilera,1
+PER,Ah,1
+PER,Ahumada,1
+PER,Ajwalil,1
+PER,Al Curandero,1
+PER,Aldrete,1
+PER,Alejandro Barda,1
+PER,Alfonso Cañaveral,1
+PER,Alguien bisbiseó,1
+PER,Alza,1
+PER,Amandita,1
+PER,Amaro,1
+PER,Amaru Cancha,1
+PER,Ana,1
+PER,Ana María,1
+PER,Anda,1
+PER,Ando,1
+PER,Antonio Isabel,1
+PER,Antonio Rojas,1
+PER,Anuló,1
+PER,Apegaba,1
+PER,Apolinar Moscote,1
+PER,Aquella,1
+PER,Arregla,1
+PER,Artaza,1
+PER,Artemio,1
+PER,Arturo,1
+PER,Arístides Arrieta,1
+PER,Aspirarás,1
+PER,Así,1
+PER,Atala,1
+PER,Atalita,1
+PER,Aturdido,1
+PER,Augusto,1
+PER,Aumentaba,1
+PER,Aureliano Babilonia,1
+PER,Avergonzarme,1
+PER,Ay Diosito,1
+PER,Baba,1
+PER,Balcázar,1
+PER,Balín,1
+PER,Bartolo,1
+PER,Bartolomé,1
+PER,Bartolomé San Juan,1
+PER,Baruc,1
+PER,Basta,1
+PER,Beatriz,1
+PER,Beda el Venerable,1
+PER,Bernardino Villalpando,1
+PER,Bondojo,1
+PER,Borja,1
+PER,CATALINA DÍAZ,1
+PER,Cabrera,1
+PER,Caifás,1
+PER,Callados,1
+PER,Caminaba Úrsulo,1
+PER,Caminar,1
+PER,Cancino,1
+PER,Carmen B. de Arrieta,1
+PER,Carranza,1
+PER,Castelgandolfo,1
+PER,Catalina Bernal,1
+PER,Catalina Díaz Puiljá,1
+PER,Cataure,1
+PER,Caían,1
+PER,Celestino,1
+PER,Chalo,1
+PER,Chasán,1
+PER,Chau,1
+PER,Chichuis,1
+PER,Chingao,1
+PER,Cierto,1
+PER,Clementina,1
+PER,Cleofas,1
+PER,Colgaremos al Juez,1
+PER,Comió,1
+PER,Concepción,1
+PER,Construía,1
+PER,Contra,1
+PER,Corazón Cabral,1
+PER,Coronado,1
+PER,Corrí,1
+PER,Costearon,1
+PER,Costó,1
+PER,Creyó,1
+PER,Creí,1
+PER,Cric,1
+PER,Cristiano,1
+PER,Cristo Rey,1
+PER,Cruz Isabel,1
+PER,Cruzaban,1
+PER,Cuco,1
+PER,Cuentan,1
+PER,Cuesta del Mal Ladrón,1
+PER,Cuidaban,1
+PER,Cuilán,1
+PER,Cumplirían,1
+PER,Cumplióse,1
+PER,Cundió,1
+PER,Cuídalos,1
+PER,Cárdenas,1
+PER,Cástulo Pizarro,1
+PER,Damiana Cisneros,1
+PER,Damián Limón,1
+PER,Daniel,1
+PER,Daría,1
+PER,De La Tarabilla,1
+PER,De Mercedes,1
+PER,Debería,1
+PER,Debía,1
+PER,Decí,1
+PER,Decía,1
+PER,Decía Luzbel,1
+PER,Decían,1
+PER,Deféric,1
+PER,Dejaríamos,1
+PER,Delia,1
+PER,Demetrio Pumaylly,1
+PER,Descendía,1
+PER,Desembocaron,1
+PER,Despenó,1
+PER,Desviando,1
+PER,Diana,1
+PER,Dije,1
+PER,Dijiste,1
+PER,Dile,1
+PER,Dimas Gómez,1
+PER,Dinamitando,1
+PER,Dio,1
+PER,Dios Padre,1
+PER,Discordancias,1
+PER,Disipó,1
+PER,Disminuyeron,1
+PER,Dispénseme,1
+PER,Divina Providencia,1
+PER,Dizque,1
+PER,Dolítico,1
+PER,Dominaciones,1
+PER,Domingo,1
+PER,Domitila,1
+PER,Don Ambrosio Pérez,1
+PER,Don Epifanio,1
+PER,Don Felipe,1
+PER,Don Jesusito,1
+PER,Don Pedro,1
+PER,Don Román Capistrán,1
+PER,Don Sebastián,1
+PER,Don Vicente,1
+PER,Dormía,1
+PER,Doña Adelina,1
+PER,Doña Elvira,1
+PER,Dulce Nombre,1
+PER,Déjeme,1
+PER,EL,1
+PER,Eduviges Dyada,1
+PER,El Chorano,1
+PER,El Gaspar,1
+PER,El Lucho,1
+PER,El Padre Reyes,1
+PER,El Señor,1
+PER,El general Espinosa,1
+PER,El señor Jesucristo,1
+PER,Elizardo Díaz,1
+PER,Elvira,1
+PER,Elvira Montúfar,1
+PER,Elí,1
+PER,Emancipado,1
+PER,Emiliano Palancares,1
+PER,Encendió,1
+PER,Encogióse,1
+PER,Entre,1
+PER,Entretanto,1
+PER,Entrevió,1
+PER,Ese Rito Becerra,1
+PER,Espada,1
+PER,Esperaron,1
+PER,Espiridión,1
+PER,Espiridión Ramos,1
+PER,Esteban,1
+PER,Estoy,1
+PER,Eusebio Tecún,1
+PER,Evíteme,1
+PER,Exhausto,1
+PER,Expondría,1
+PER,Ezequiel,1
+PER,Factum hoc existentiam Dei,1
+PER,Fascinado,1
+PER,Felipe Hurtado,1
+PER,Felipe Ángeles,1
+PER,Felisa Martínez de Henestrosa,1
+PER,Fernanda.,1
+PER,Fidencio,1
+PER,Finalmente,1
+PER,Fingiendo,1
+PER,Florencio,1
+PER,Flores,1
+PER,Ford,1
+PER,Fordson,1
+PER,Fortino Sánchez,1
+PER,Francisca,1
+PER,Francisco I. Madero,1
+PER,Francisco Villa,1
+PER,Francisco el Hombre,1
+PER,Fulgor Sedano,1
+PER,Gallinazo,1
+PER,Garabito,1
+PER,García,1
+PER,Gaspar Ilóm! ¡,1
+PER,Gaspar. Me salvé,1
+PER,Genovevo Blanco,1
+PER,Germán,1
+PER,Goiburú,1
+PER,González,1
+PER,Gua Macario Pitogüe! Los mellizos,1
+PER,Guanslá,1
+PER,Gumersindo Parga,1
+PER,Gómez,1
+PER,Hada,1
+PER,Haré,1
+PER,Hermanito,1
+PER,Herodes,1
+PER,Hila,1
+PER,Hoc,1
+PER,Hogar,1
+PER,Hu,1
+PER,Humaban,1
+PER,Humo,1
+PER,Inclinada,1
+PER,Inclinado,1
+PER,Inocencio Rodríguez,1
+PER,Inspector Galarza,1
+PER,Ireneo,1
+PER,Isabel Cruz,1
+PER,Isaías,1
+PER,Isidoro,1
+PER,JACOBO Ibarra,1
+PER,Jacinto,1
+PER,Jaime,1
+PER,Jamásmente,1
+PER,Jara,1
+PER,Jenízaro,1
+PER,Jerónimo. Iba,1
+PER,Jesucristo Coronado,1
+PER,Jesusa,1
+PER,Jesusito,1
+PER,Jesusito Trujillo,1
+PER,Jesús Carranza,1
+PER,Jesús Nazareno,1
+PER,Jiménez,1
+PER,Joaquín,1
+PER,Jonás,1
+PER,Josefina,1
+PER,Josefina —Fina,1
+PER,José,1
+PER,José Arcadio Segundo,1
+PER,José Asunción Robles,1
+PER,Juan Cariño,1
+PER,Juan Espinosa,1
+PER,Juan Pérez,1
+PER,Juan Urquizo,1
+PER,Juana Rosa,1
+PER,Juan… Vengo,1
+PER,Juliancito Coy,1
+PER,Junté,1
+PER,Justina,1
+PER,Justo Juez,1
+PER,Karaí Tuyá,1
+PER,La,1
+PER,La Hilacha,1
+PER,La Madre,1
+PER,La María Regalada,1
+PER,La Máquina,1
+PER,La señora Goríbar,1
+PER,Las Hijas de María,1
+PER,Leviatán,1
+PER,Liebres,1
+PER,Lilia,1
+PER,Llamas,1
+PER,Llamé,1
+PER,Llano,1
+PER,Llenas,1
+PER,Llora,1
+PER,Lloró,1
+PER,Llovió,1
+PER,Lola,1
+PER,Lorenzo trotará,1
+PER,Lucas,1
+PER,Lucas Maclas,1
+PER,Luchi,1
+PER,Lucifer,1
+PER,Lucía,1
+PER,Luis Gonzaga,1
+PER,Luis XV! Sí,1
+PER,Luisa,1
+PER,Luisita,1
+PER,Luzbella,1
+PER,Lázaro Cárdenas,1
+PER,Líbreme de Micaela,1
+PER,MARÍA,1
+PER,Madero-Vázquez Gómez,1
+PER,Madre del Viejo Testamento,1
+PER,Magos,1
+PER,Maligno,1
+PER,Mandujano,1
+PER,Maravilla,1
+PER,Marcelina. Me,1
+PER,Marcelino Gora,1
+PER,Marchar,1
+PER,Martel,1
+PER,Martín Ilóm,1
+PER,Martínez,1
+PER,María Angola,1
+PER,María Griselda,1
+PER,María Tecún De,1
+PER,Matas,1
+PER,Maywa,1
+PER,Melchor,1
+PER,Melesio,1
+PER,Melitón Isasi,1
+PER,Mentira,1
+PER,Meras,1
+PER,Mercurio,1
+PER,Mero,1
+PER,Micaela Rodríguez,1
+PER,Miguel Ángel,1
+PER,Miro,1
+PER,Miré,1
+PER,Miró,1
+PER,Modera,1
+PER,Moisés,1
+PER,Molina,1
+PER,Montiel,1
+PER,Montón de mujeres,1
+PER,Morirían,1
+PER,Morse,1
+PER,Moscote,1
+PER,Márquez,1
+PER,Más,1
+PER,Míralos,1
+PER,Nacimiento,1
+PER,Nadie,1
+PER,Nataniel,1
+PER,Natividad Espinoza,1
+PER,Nefer vacila,1
+PER,Nego,1
+PER,Nerón,1
+PER,Neurasténico,1
+PER,Nicandro,1
+PER,Nicanor,1
+PER,Nieves,1
+PER,Ninguno,1
+PER,Niño Perdido,1
+PER,No,1
+PER,Nora,1
+PER,Nostálgicos,1
+PER,Nítidamente Egoavil,1
+PER,Obregón,1
+PER,Odiaban,1
+PER,Ojalá,1
+PER,Olinto Serrano,1
+PER,Olvídose,1
+PER,Ongoy,1
+PER,Oreja,1
+PER,Otazú,1
+PER,Otazú y Rivas,1
+PER,Ozuna,1
+PER,Oían,1
+PER,Oíanse,1
+PER,Oíste,1
+PER,Padre Chasán,1
+PER,Padre Eterno,1
+PER,Padre Islas,1
+PER,Pancho López,1
+PER,Pardo,1
+PER,Pasarían,1
+PER,Pascual,1
+PER,Pascual Cornejo,1
+PER,Pascual Morales,1
+PER,Pascual de Pérez y León,1
+PER,Pedro Aguilar,1
+PER,Pedro Kokchi,1
+PER,Pedro Mártir,1
+PER,Pensando,1
+PER,Pensándolo,1
+PER,Pensó,1
+PER,Peor,1
+PER,Perdonemos al Viejo,1
+PER,Pero Felícitas,1
+PER,Persistió,1
+PER,Pestañeó,1
+PER,Pierrot,1
+PER,Pifanio,1
+PER,Pioquinto,1
+PER,Piénsalo,1
+PER,Plantóse,1
+PER,Pobre Catalina,1
+PER,Poch,1
+PER,Podía,1
+PER,Polonio,1
+PER,Porfirio Díaz,1
+PER,Porfirio Mansilla,1
+PER,Praxedis Torres,1
+PER,Preguntó,1
+PER,Presidente,1
+PER,Primeramente,1
+PER,Princesa,1
+PER,Procuró,1
+PER,Prohibía,1
+PER,Pronto agarrarían,1
+PER,Prudencia,1
+PER,Prudencio Aguilar,1
+PER,Príncipe,1
+PER,Páez,1
+PER,Pálidos,1
+PER,Quemaban,1
+PER,Querubines,1
+PER,Quesada,1
+PER,Qui,1
+PER,Quique,1
+PER,Quiso,1
+PER,Rafaela,1
+PER,Rancas,1
+PER,Rebeca Buendía,1
+PER,Rebuscó,1
+PER,Recogedero de Trujillos,1
+PER,Recordando,1
+PER,Refugio Díaz,1
+PER,Relámpagos,1
+PER,Rentería,1
+PER,Reparada,1
+PER,Resbaló,1
+PER,Resignadamente,1
+PER,Resplandor,1
+PER,Resurrección,1
+PER,Retrocedió,1
+PER,Rey,1
+PER,Reyes,1
+PER,Rezar,1
+PER,Rito,1
+PER,Robarme,1
+PER,Robles,1
+PER,Rociaban,1
+PER,Rodeábalos,1
+PER,Rodolfito,1
+PER,Rodolfo Goríbar,1
+PER,Rodrigo y Gonzalo,1
+PER,Romerito,1
+PER,Romo,1
+PER,Román Capistrán,1
+PER,Roque,1
+PER,Rosas,1
+PER,Rómulo Garabito,1
+PER,SAN JUAN,1
+PER,Sabes,1
+PER,Sabido,1
+PER,Sabés,1
+PER,Saliva de basca,1
+PER,Salvinia,1
+PER,San Abraham,1
+PER,San Caralampio,1
+PER,San Jacob,1
+PER,San Jorge,1
+PER,San Juan Fiador,1
+PER,Santa Sofía de la Piedad,1
+PER,Sara Gallo,1
+PER,Saturnino Cedillo,1
+PER,Sebastián Barda,1
+PER,Seguían,1
+PER,Sentí,1
+PER,Sentóse,1
+PER,Serafín,1
+PER,Servime,1
+PER,Señor de las Necesidades,1
+PER,Señores,1
+PER,Siembren,1
+PER,Simeón,1
+PER,Simón,1
+PER,Siquiera,1
+PER,Sobrevino,1
+PER,Sobrevivió,1
+PER,Sol,1
+PER,Sor Marta,1
+PER,Staurófila,1
+PER,Stevenson,1
+PER,Su Alteza Serenísima,1
+PER,Su señor,1
+PER,Subía,1
+PER,Supo,1
+PER,Suspiró,1
+PER,Suya,1
+PER,Sáquense,1
+PER,Taco,1
+PER,Tardo,1
+PER,Teo Parga,1
+PER,Theos,1
+PER,Tiburcio Mena,1
+PER,Timoteo Limón,1
+PER,Tobías,1
+PER,Tocho,1
+PER,Toda,1
+PER,Todo Chactajal,1
+PER,Tomás Machojón,1
+PER,Tordillo,1
+PER,Torres,1
+PER,Transcurrido,1
+PER,Transpiraba,1
+PER,Trató de seducirla,1
+PER,Traía tapada la cabeza,1
+PER,Trepé,1
+PER,Trinidad Pérez de Soto,1
+PER,Trinis,1
+PER,Tronarán,1
+PER,Tropezó,1
+PER,Tuviste,1
+PER,Tzotl,1
+PER,Tómelo,1
+PER,Uamádose Tiburcio Mena,1
+PER,Utimio,1
+PER,Vaca Manuela,1
+PER,Valentín Urdáñez,1
+PER,Vaya,1
+PER,Venustiano Carranza,1
+PER,Verá,1
+PER,Verónica,1
+PER,Veía,1
+PER,Vicenta,1
+PER,Vicente,1
+PER,Victoria,1
+PER,Virgen,1
+PER,Vivaaa,1
+PER,Vuelve,1
+PER,Víctor Pusa,1
+PER,Yanaceniza,1
+PER,Yancaragra,1
+PER,Zacarías,1
+PER,Zapata,1
+PER,Zurdo,1
+PER,acciona,1
+PER,adiós…,1
+PER,ai júntate,1
+PER,arrearás,1
+PER,atque in,1
+PER,audiat,1
+PER,bah,1
+PER,bandolón,1
+PER,borbotones,1
+PER,cabrestean novillos,1
+PER,coeteris,1
+PER,compurgar,1
+PER,descenderás,1
+PER,desmoches apagosos,1
+PER,dijiste Arturo,1
+PER,discolerías,1
+PER,dispénseme,1
+PER,don Gamalie,1
+PER,don Jesusito,1
+PER,don Justo,1
+PER,don Maywa,1
+PER,don Mártires,1
+PER,doña Lola,1
+PER,echóse,1
+PER,ennoblecían,1
+PER,enzarzar novelerías,1
+PER,escobeta,1
+PER,fierro,1
+PER,fueguear,1
+PER,gemebundo,1
+PER,general Moncada,1
+PER,general Villa,1
+PER,güevón,1
+PER,hilachiento,1
+PER,humazón helada,1
+PER,jallen,1
+PER,jondear,1
+PER,la María,1
+PER,la Virgen,1
+PER,layk’a,1
+PER,lebrón,1
+PER,madona de cúpula,1
+PER,madrugue,1
+PER,mamacita,1
+PER,mi muchacha,1
+PER,midas,1
+PER,nacencia,1
+PER,nacerás,1
+PER,novelerías,1
+PER,olerás,1
+PER,pardear,1
+PER,parió trillizos,1
+PER,perengano,1
+PER,pinto,1
+PER,porfió,1
+PER,puta,1
+PER,rebelóse,1
+PER,renacían,1
+PER,resfriarte,1
+PER,roque,1
+PER,santa Úrsula,1
+PER,sequentur coro,1
+PER,señor Baigorria,1
+PER,señor Caruso,1
+PER,señor cura,1
+PER,statum,1
+PER,talonazos,1
+PER,tóla hijaeyeyé legusta,1
+PER,unto de luciérnaga,1
+PER,viboreó,1
+PER,zutanito,1
+PER,Álvarez,1
+PER,Álvaro,1
+PER,Álvaro Obregón,1
+PER,Ángel,1
+PER,Éste También,1
